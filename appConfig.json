@@ -1,0 +1,5085 @@
+{
+  "universities": [
+    {
+      "key": "kaist",
+      "name_ko": "카이스트",
+      "name_en": "KAIST",
+      "domains" : ["kaist.ac.kr", "alumni.kaist.ac.kr"],
+      "majors": [
+        {
+          "key": "kaist_physics",
+          "name_ko": "물리학과",
+          "name_en": "Department of Physics"
+        },
+        {
+          "key": "kaist_maths",
+          "name_ko": "수리과학과",
+          "name_en": "Department of Mathematical Sciences"
+        },
+        {
+          "key": "kaist_chemistry",
+          "name_ko": "화학과",
+          "name_en": "Department of Chemistry"
+        },
+        {
+          "key": "kaist_grad_nano",
+          "name_ko": "나노과학기술대학원",
+          "name_en": "Graduate School of Nanoscience and Technology"
+        },
+        {
+          "key": "kaist_grad_quantum",
+          "name_ko": "양자대학원",
+          "name_en": "Graduate School of Quantum Science and Technology"
+        },
+        {
+          "key": "kaist_life",
+          "name_ko": "생명과학과",
+          "name_en": "Department of Biological Sciences"
+        },
+        {
+          "key": "kaist_braincognitive",
+          "name_ko": "뇌인지과학과",
+          "name_en": "Department of Brain and Cognitive Sciences"
+        },
+        {
+          "key": "kaist_grad_medical",
+          "name_ko": "의과학대학원",
+          "name_en": "Graduate School of Medical Science and Engineering"
+        },
+        {
+          "key": "kaist_grad_bioengineering",
+          "name_ko": "공학생물학대학원",
+          "name_en": "Graduate School of Bio-Engineering"
+        },
+        {
+          "key": "kaist_grad_bioregenerative",
+          "name_ko": "줄기세포및재생생물학대학원",
+          "name_en": "Graduate School of Stem Cell & Regenerative Biology"
+        },
+        {
+          "key": "kaist_mechanical",
+          "name_ko": "기계공학과",
+          "name_en": "Department of Mechanical Engineering"
+        },
+        {
+          "key": "kaist_aerospace",
+          "name_ko": "항공우주공학과",
+          "name_en": "Department of Aerospace Engineering"
+        },
+        {
+          "key": "kaist_electrical",
+          "name_ko": "전기및전자공학부",
+          "name_en": "School of Electrical Engineering"
+        },
+        {
+          "key": "kaist_computer",
+          "name_ko": "전산학부",
+          "name_en": "School of Computing"
+        },
+        {
+          "key": "kaist_civil",
+          "name_ko": "건설및환경공학과",
+          "name_en": "Department of Civil & Environmental Engineering"
+        },
+        {
+          "key": "kaist_biobrain",
+          "name_ko": "바이오및뇌공학과",
+          "name_en": "Department of Bio & Brain Engineering"
+        },
+        {
+          "key": "kaist_industrialdesign",
+          "name_ko": "산업디자인학과",
+          "name_en": "Department of Industrial Design"
+        },
+        {
+          "key": "kaist_industrialmanagement",
+          "name_ko": "산업경영",
+          "name_en": "Department of Industrial Management"
+        },
+        {
+          "key": "kaist_industrialengineering",
+          "name_ko": "산업시스템공학과",
+          "name_en": "Department of Industrial & Systems Engineering"
+        },
+        {
+          "key": "kaist_biochemical",
+          "name_ko": "생명화학공학과",
+          "name_en": "Department of Chemical & Biomolecular Engineering"
+        },
+        {
+          "key": "kaist_materials",
+          "name_ko": "신소재공학과",
+          "name_en": "Department of Materials Science & Engineering"
+        },
+        {
+          "key": "kaist_nuclear",
+          "name_ko": "원자력및양자공학과",
+          "name_en": "Department of Nuclear & Quantum Engineering"
+        },
+        {
+          "key": "kaist_semiconductor",
+          "name_ko": "반도체시스템공학과",
+          "name_en": "Department of Semiconductor System Engineering"
+        },
+        {
+          "key": "kaist_grad_mobility",
+          "name_ko": "조천식모빌리티대학원",
+          "name_en": "Cho Chun Shik Graduate School of Mobility"
+        },
+        {
+          "key": "kaist_grad_ai",
+          "name_ko": "김재철AI대학원",
+          "name_en": "Kim Jaechul Graduate School of AI"
+        },
+        {
+          "key": "kaist_grad_greengrowth",
+          "name_ko": "녹색성장지속가능대학원",
+          "name_en": "Graduate School of Green Growth & Sustainability"
+        },
+        {
+          "key": "kaist_grad_semiconductor",
+          "name_ko": "반도체공학대학원",
+          "name_en": "Graduate School of Semiconductor Engineering"
+        },
+        {
+          "key": "kaist_grad_aisemiconductor",
+          "name_ko": "인공지능반도체대학원",
+          "name_en": "Graduate School of AI Semiconductor"
+        },
+        {
+          "key": "kaist_grad_metaverse",
+          "name_ko": "메타버스대학원",
+          "name_en": "Graduate School of Metaverse"
+        },
+        {
+          "key": "kaist_grad_systemarchitecture",
+          "name_ko": "시스템아키텍트대학원",
+          "name_en": "Graduate School of System Architecture"
+        },
+        {
+          "key": "kaist_humanities",
+          "name_ko": "디지털인문사회과학부",
+          "name_en": "School of Digital Humanities & Social Sciences"
+        },
+        {
+          "key": "kaist_grad_culturetech",
+          "name_ko": "문화기술대학원",
+          "name_en": "Graduate School of Culture Technology"
+        },
+        {
+          "key": "kaist_grad_futurestrategy",
+          "name_ko": "문술미래전략대학원",
+          "name_en": "Moon Soul Graduate School of Future Strategy"
+        },
+        {
+          "key": "kaist_grad_scitechpolicy",
+          "name_ko": "과학기술정책대학원",
+          "name_en": "Graduate School of Science & Technology Policy"
+        },
+        {
+          "key": "kaist_grad_managementengineering",
+          "name_ko": "경영공학 (석사)",
+          "name_en": "Graduate School of Business & Technology Management"
+        },
+        {
+          "key": "kaist_managementengineering",
+          "name_ko": "경영공학 (학사)",
+          "name_en": "School of Business & Technology Management"
+        },
+        {
+          "key": "kaist_management_science",
+          "name_ko": "경영과학",
+          "name_en": "Management Science"
+        },
+        {
+          "key": "kaist_techmanagement",
+          "name_ko": "기술경영학부",
+          "name_en": "School of Management of Technology"
+        },
+        {
+          "key": "kaist_grad_business",
+          "name_ko": "KAIST경영전문대학원",
+          "name_en": "KAIST Graduate School of Business"
+        },
+        {
+          "key": "kaist_grad_finance",
+          "name_ko": "금융전문대학원",
+          "name_en": "Graduate School of Finance"
+        },
+        {
+          "key": "kaist_program_management",
+          "name_ko": "경영자과정",
+          "name_en": "Executive Management Program"
+        },
+        {
+          "key": "kaist_grad_techmanagement",
+          "name_ko": "기술경영전문대학원",
+          "name_en": "Graduate School of Management of Technology"
+        },
+        {
+          "key": "kaist_grad_digitalinnovation",
+          "name_ko": "글로벌디지털혁신대학원",
+          "name_en": "Graduate School of Global Digital Innovation"
+        },
+        {
+          "key": "kaist_grad_bioinnovation",
+          "name_ko": "바이오혁신경영전문대학원",
+          "name_en": "Graduate School of Bio-Innovation Management"
+        },
+        {
+          "key": "kaist_fusiontalent",
+          "name_ko": "융합인재학부",
+          "name_en": "School of Transdisciplinary Studies"
+        },
+        {
+          "key": "kaist_grad_security",
+          "name_ko": "안보과학기술대학원",
+          "name_en": "Graduate School of Security Science & Technology"
+        },
+        {
+          "key": "kaist_grad_cybersecurity",
+          "name_ko": "사이버안보기술대학원",
+          "name_en": "Graduate School of Cybersecurity Technology"
+        },
+        {
+          "key": "kaist_grad_data_science",
+          "name_ko": "데이터사이언스대학원",
+          "name_en": "Graduate School of Data Science"
+        },
+        {
+          "key": "kaist_freshman",
+          "name_ko": "새내기과정학부",
+          "name_en": "Freshman Division"
+        }
+      ]
+    },
+    {
+      "key": "ewha",
+      "name_ko": "이화여자대학교",
+      "name_en": "Ewha Womans University",
+      "domains" : ["ewha.ac.kr", "ewhain.net"],
+      "majors": [
+        {
+          "key": "ewha_korean_language_and_literature",
+          "name_ko": "국어국문학과",
+          "name_en": "Department of Korean Language & Literature"
+        },
+        {
+          "key": "ewha_chinese_language_and_literature",
+          "name_ko": "중어중문학과",
+          "name_en": "Department of Chinese Language & Literature"
+        },
+        {
+          "key": "ewha_french_language_and_literature",
+          "name_ko": "불어불문학과",
+          "name_en": "Department of French Language & Literature"
+        },
+        {
+          "key": "ewha_german_language_and_literature",
+          "name_ko": "독어독문학과",
+          "name_en": "Department of German Language & Literature"
+        },
+        {
+          "key": "ewha_history",
+          "name_ko": "사학과",
+          "name_en": "Department of History"
+        },
+        {
+          "key": "ewha_philosophy",
+          "name_ko": "철학과",
+          "name_en": "Department of Philosophy"
+        },
+        {
+          "key": "ewha_christian_studies",
+          "name_ko": "기독교학과",
+          "name_en": "Department of Christian Studies"
+        },
+        {
+          "key": "ewha_division_of_english_language_and_literature",
+          "name_ko": "영어영문학부",
+          "name_en": "Division of English Language & Literature"
+        },
+        {
+          "key": "ewha_political_science_and_international_relations",
+          "name_ko": "정치외교학과",
+          "name_en": "Department of Political Science & International Relations"
+        },
+        {
+          "key": "ewha_public_administration",
+          "name_ko": "행정학과",
+          "name_en": "Department of Public Administration"
+        },
+        {
+          "key": "ewha_economics",
+          "name_ko": "경제학과",
+          "name_en": "Department of Economics"
+        },
+        {
+          "key": "ewha_library_and_information_science",
+          "name_ko": "문헌정보학과",
+          "name_en": "Department of Library & Information Science"
+        },
+        {
+          "key": "ewha_sociology",
+          "name_ko": "사회학과",
+          "name_en": "Department of Sociology"
+        },
+        {
+          "key": "ewha_social_welfare",
+          "name_ko": "사회복지학과",
+          "name_en": "Department of Social Welfare"
+        },
+        {
+          "key": "ewha_psychology",
+          "name_ko": "심리학과",
+          "name_en": "Department of Psychology"
+        },
+        {
+          "key": "ewha_consumer_studies",
+          "name_ko": "소비자학과",
+          "name_en": "Department of Consumer Studies"
+        },
+        {
+          "key": "ewha_division_of_communication_and_media",
+          "name_ko": "커뮤니케이션·미디어학부",
+          "name_en": "Division of Communication & Media"
+        },
+        {
+          "key": "ewha_mathematics",
+          "name_ko": "수학과",
+          "name_en": "Department of Mathematics"
+        },
+        {
+          "key": "ewha_statistics",
+          "name_ko": "통계학과",
+          "name_en": "Department of Statistics"
+        },
+        {
+          "key": "ewha_physics",
+          "name_ko": "물리학과",
+          "name_en": "Department of Physics"
+        },
+        {
+          "key": "ewha_chemistry_and_nanoscience",
+          "name_ko": "화학·나노과학과",
+          "name_en": "Chemistry & Nanoscience"
+        },
+        {
+          "key": "ewha_life_sciences",
+          "name_ko": "생명과학과",
+          "name_en": "Life Sciences"
+        },
+        {
+          "key": "ewha_electronic_and_electrical_engineering",
+          "name_ko": "전자전기공학과",
+          "name_en": "Electronic & Electrical Engineering"
+        },
+        {
+          "key": "ewha_semiconductor_engineering",
+          "name_ko": "융합전자반도체공학부 - 지능형반도체공학전공",
+          "name_en": "Semiconductor Engineering"
+        },
+        {
+          "key": "ewha_food_science_and_biotechnology",
+          "name_ko": "식품생명공학과",
+          "name_en": "Department of Food Science & Biotechnology"
+        },
+        {
+          "key": "ewha_chemical_engineering_and_materials_science",
+          "name_ko": "화공신소재공학과",
+          "name_en": "Department of Chemical Engineering & Materials Science"
+        },
+        {
+          "key": "ewha_architecture",
+          "name_ko": "건축학과",
+          "name_en": "Department of Architecture"
+        },
+        {
+          "key": "ewha_architectural_and_urban_systems_engineering",
+          "name_ko": "건축도시시스템공학과",
+          "name_en": "Department of Architectural and Urban Systems Engineering"
+        },
+        {
+          "key": "ewha_environmental_science_and_engineering",
+          "name_ko": "환경공학과",
+          "name_en": "Department of Environmental Science & Engineering"
+        },
+        {
+          "key": "ewha_climate_and_energy_systems_engineering",
+          "name_ko": "기후에너지시스템공학과",
+          "name_en": "Department of Climate and Energy Systems Engineering"
+        },
+        {
+          "key": "ewha_mechanical_and_biomedical_engineering",
+          "name_ko": "휴먼기계바이오공학과",
+          "name_en": "Department of Mechanical and Biomedical Engineering"
+        },
+        {
+          "key": "ewha_keyboard_instruments",
+          "name_ko": "건반악기과",
+          "name_en": "Department of Keyboard Instruments"
+        },
+        {
+          "key": "ewha_orchestral_instruments",
+          "name_ko": "관현악과",
+          "name_en": "Department of Orchestral Instruments"
+        },
+        {
+          "key": "ewha_voice",
+          "name_ko": "성악과",
+          "name_en": "Department of Voice"
+        },
+        {
+          "key": "ewha_composition",
+          "name_ko": "작곡과",
+          "name_en": "Department of Composition"
+        },
+        {
+          "key": "ewha_korean_music",
+          "name_ko": "한국음악과",
+          "name_en": "Department of Korean Music"
+        },
+        {
+          "key": "ewha_dance",
+          "name_ko": "무용과",
+          "name_en": "Department of Dance"
+        },
+        {
+          "key": "ewha_korean_painting",
+          "name_ko": "조형예술학부 - 동양화전공",
+          "name_en": "Korean Painting"
+        },
+        {
+          "key": "ewha_painting",
+          "name_ko": "조형예술학부 - 서양화전공",
+          "name_en": "Painting"
+        },
+        {
+          "key": "ewha_sculpture",
+          "name_ko": "조형예술학부 - 조소전공",
+          "name_en": "Sculpture"
+        },
+        {
+          "key": "ewha_ceramics",
+          "name_ko": "조형예술학부 - 도자예술전공",
+          "name_en": "Ceramics"
+        },
+        {
+          "key": "ewha_spatial_design",
+          "name_ko": "디자인학부 - 공간디자인전공",
+          "name_en": "Spatial Design"
+        },
+        {
+          "key": "ewha_visual_communication_design",
+          "name_ko": "디자인학부 - 시각디자인전공",
+          "name_en": "Visual Communication Design"
+        },
+        {
+          "key": "ewha_industrial_design",
+          "name_ko": "디자인학부 - 산업디자인전공",
+          "name_en": "Industrial Design"
+        },
+        {
+          "key": "ewha_media_interaction_design",
+          "name_ko": "디자인학부 - 영상디자인전공",
+          "name_en": "Media Interaction Design"
+        },
+        {
+          "key": "ewha_fiber_arts",
+          "name_ko": "섬유·패션학부 - 섬유예술전공",
+          "name_en": "Fiber Arts"
+        },
+        {
+          "key": "ewha_fashion_design",
+          "name_ko": "패션디자인전공",
+          "name_en": "Fashion Design"
+        },
+        {
+          "key": "ewha_education",
+          "name_ko": "교육학과",
+          "name_en": "Department of Education"
+        },
+        {
+          "key": "ewha_department_of_early_childhood_education",
+          "name_ko": "유아교육과",
+          "name_en": "Department of Early Childhood Education"
+        },
+        {
+          "key": "ewha_department_of_elementary_education",
+          "name_ko": "초등교육과",
+          "name_en": "Department of Elementary Education"
+        },
+        {
+          "key": "ewha_educational_technology",
+          "name_ko": "교육공학과",
+          "name_en": "Department of Educational Technology"
+        },
+        {
+          "key": "ewha_department_of_special_education",
+          "name_ko": "특수교육과",
+          "name_en": "Department of Special Education"
+        },
+        {
+          "key": "ewha_department_of_english_education",
+          "name_ko": "영어교육과",
+          "name_en": "Department of English Education"
+        },
+        {
+          "key": "ewha_department_of_social_studies_education",
+          "name_ko": "사회과교육과",
+          "name_en": "Department of Social Studies Education"
+        },
+        {
+          "key": "ewha_department_of_korean_language_education",
+          "name_ko": "국어교육과",
+          "name_en": "Department of Korean Language Education"
+        },
+        {
+          "key": "ewha_department_of_science_education",
+          "name_ko": "과학교육과",
+          "name_en": "Department of Science Education"
+        },
+        {
+          "key": "ewha_department_of_mathematics_education",
+          "name_ko": "수학교육과",
+          "name_en": "Department of Mathematics Education"
+        },
+        {
+          "key": "ewha_division_of_business_administration",
+          "name_ko": "경영학부",
+          "name_en": "Division of Business Administration"
+        },
+        {
+          "key": "ewha_content_convergence",
+          "name_ko": "융합콘텐츠학과",
+          "name_en": "Department of Content Convergence"
+        },
+        {
+          "key": "ewha_fashion_industry",
+          "name_ko": "의류산업학과",
+          "name_en": "Department of Fashion Industry"
+        },
+        {
+          "key": "ewha_international_office_administration",
+          "name_ko": "국제사무학과",
+          "name_en": "Department of International Office Administration"
+        },
+        {
+          "key": "ewha_nutritional_science_and_food_management",
+          "name_ko": "식품영양학과",
+          "name_en": "Department of Nutritional Science & Food Management"
+        },
+        {
+          "key": "ewha_health_convergence",
+          "name_ko": "융합보건학과",
+          "name_en": "Department of Health Convergence"
+        },
+        {
+          "key": "ewha_kinesiology_and_sports_studies",
+          "name_ko": "체육과학부",
+          "name_en": "Division of Kinesiology & Sports Studies"
+        },
+        {
+          "key": "ewha_premedical_school",
+          "name_ko": "의예과",
+          "name_en": "Premedical School"
+        },
+        {
+          "key": "ewha_medical_school",
+          "name_ko": "의학과",
+          "name_en": "Medical School"
+        },
+        {
+          "key": "ewha_nursing",
+          "name_ko": "간호학부 - 간호학전공",
+          "name_en": "Nursing"
+        },
+        {
+          "key": "ewha_global_health_and_nursing",
+          "name_ko": "간호학부 - 글로벌건강간호학전공",
+          "name_en": "Global Health & Nursing"
+        },
+        {
+          "key": "ewha_pharmacy",
+          "name_ko": "약학과",
+          "name_en": "Department of Pharmacy"
+        },
+        {
+          "key": "ewha_scranton_honors_program",
+          "name_ko": "스크랜튼학부 (자유전공)",
+          "name_en": "Scranton Honors Program"
+        },
+        {
+          "key": "ewha_division_of_brain_and_cognitive_sciences",
+          "name_ko": "뇌·인지과학부",
+          "name_en": "Division of Brain & Cognitive Sciences"
+        },
+        {
+          "key": "ewha_international_studies",
+          "name_ko": "국제학부 - 국제학전공",
+          "name_en": "International Studies"
+        },
+        {
+          "key": "ewha_global_korean_studies",
+          "name_ko": "국제학부 - 글로벌한국학전공",
+          "name_en": "Global Korean Studies"
+        },
+        {
+          "key": "ewha_computer_science_and_engineering",
+          "name_ko": "컴퓨터공학과",
+          "name_en": "Department of Computer Science & Engineering"
+        },
+        {
+          "key": "ewha_cyber_security",
+          "name_ko": "사이버보안학과",
+          "name_en": "Department of Cyber Security"
+        },
+        {
+          "key": "ewha_artificial_intelligence",
+          "name_ko": "인공지능전공",
+          "name_en": "Artificial Intelligence"
+        },
+        {
+          "key": "ewha_data_science",
+          "name_ko": "데이터사이언스전공",
+          "name_en": "Data Science"
+        },
+        {
+          "key": "ewha_english_language_and_literature",
+          "name_ko": "영어영문학과",
+          "name_en": "English Language & Literature"
+        },
+        {
+          "key": "ewha_art_history",
+          "name_ko": "미술사학과",
+          "name_en": "Art History"
+        },
+        {
+          "key": "ewha_communication_and_media",
+          "name_ko": "커뮤니케이션·미디어학과",
+          "name_en": "Communication & Media"
+        },
+        {
+          "key": "ewha_womens_studies",
+          "name_ko": "여성학과",
+          "name_en": "Women’s Studies"
+        },
+        {
+          "key": "ewha_child_studies",
+          "name_ko": "아동학과",
+          "name_en": "Child Studies"
+        },
+        {
+          "key": "ewha_north_korean_studies",
+          "name_ko": "북한학과",
+          "name_en": "North Korean Studies"
+        },
+        {
+          "key": "ewha_early_childhood_education",
+          "name_ko": "유아교육학과",
+          "name_en": "Early Childhood Education"
+        },
+        {
+          "key": "ewha_elementary_education",
+          "name_ko": "초등교육학과",
+          "name_en": "Elementary Education"
+        },
+        {
+          "key": "ewha_special_education",
+          "name_ko": "특수교육학과",
+          "name_en": "Special Education"
+        },
+        {
+          "key": "ewha_english_education",
+          "name_ko": "영어교육학과",
+          "name_en": "English Education"
+        },
+        {
+          "key": "ewha_social_studies_education",
+          "name_ko": "사회과교육학과",
+          "name_en": "Social Studies Education"
+        },
+        {
+          "key": "ewha_korean_language_education",
+          "name_ko": "국어교육학과",
+          "name_en": "Korean Language Education"
+        },
+        {
+          "key": "ewha_communication_disorders_speechlanguage_pathology",
+          "name_ko": "언어병리학과",
+          "name_en": "Communication Disorders (Speech-Language Pathology)"
+        },
+        {
+          "key": "ewha_law_masters_program",
+          "name_ko": "법학과 (석사과정)",
+          "name_en": "Law (Master’s program)"
+        },
+        {
+          "key": "ewha_law_phd_program",
+          "name_ko": "법학과 (박사과정)",
+          "name_en": "Law (Ph.D. program)"
+        },
+        {
+          "key": "ewha_business_administration",
+          "name_ko": "경영학과",
+          "name_en": "Business Administration"
+        },
+        {
+          "key": "ewha_music_therapy",
+          "name_ko": "음악치료학과",
+          "name_en": "Music Therapy"
+        },
+        {
+          "key": "ewha_biopharmaceutical_sciences",
+          "name_ko": "생명·약학부",
+          "name_en": "Bio-Pharmaceutical Sciences"
+        },
+        {
+          "key": "ewha_pharmaceutical_industry",
+          "name_ko": "제약산업학과",
+          "name_en": "Pharmaceutical Industry"
+        },
+        {
+          "key": "ewha_science_education",
+          "name_ko": "과학교육학과",
+          "name_en": "Science Education"
+        },
+        {
+          "key": "ewha_mathematics_education",
+          "name_ko": "수학교육학과",
+          "name_en": "Mathematics Education"
+        },
+        {
+          "key": "ewha_nursing_science",
+          "name_ko": "간호과학과",
+          "name_en": "Nursing Science"
+        },
+        {
+          "key": "ewha_ecoscience",
+          "name_ko": "에코과학부",
+          "name_en": "EcoScience"
+        },
+        {
+          "key": "ewha_medical_science",
+          "name_ko": "의과학과",
+          "name_en": "Medical Science"
+        },
+        {
+          "key": "ewha_convergence_bioscience",
+          "name_ko": "바이오융합과학과",
+          "name_en": "Convergence Bioscience"
+        },
+        {
+          "key": "ewha_brain_and_cognitive_sciences",
+          "name_ko": "뇌·인지과학과",
+          "name_en": "Brain & Cognitive Sciences"
+        },
+        {
+          "key": "ewha_ai_and_software_interdisciplinary",
+          "name_ko": "인공지능·소프트웨어학부",
+          "name_en": "AI & Software (Interdisciplinary)"
+        },
+        {
+          "key": "ewha_humanmachinebio_engineering",
+          "name_ko": "휴먼기계바이오공학부",
+          "name_en": "Human-Machine-Bio Engineering"
+        },
+        {
+          "key": "ewha_intelligent_semiconductor_engineering",
+          "name_ko": "지능형반도체학과",
+          "name_en": "Intelligent Semiconductor Engineering"
+        },
+        {
+          "key": "ewha_music_applied_music_studies",
+          "name_ko": "음악학부",
+          "name_en": "Music (Applied Music Studies)"
+        },
+        {
+          "key": "ewha_fine_arts_studio_art",
+          "name_ko": "조형예술학부",
+          "name_en": "Fine Arts (Studio Art)"
+        },
+        {
+          "key": "ewha_design_visual_and_industrial_design",
+          "name_ko": "디자인학부",
+          "name_en": "Design (Visual & Industrial Design)"
+        },
+        {
+          "key": "ewha_dance_performance_and_choreography",
+          "name_ko": "무용학과",
+          "name_en": "Dance (Performance & Choreography)"
+        },
+        {
+          "key": "ewha_medicine_medical_science",
+          "name_ko": "의학과 (의학계열)",
+          "name_en": "Medicine (Medical Science)"
+        },
+        {
+          "key": "ewha_bioethics_and_policy",
+          "name_ko": "학과간협동과정 - 생명윤리정책",
+          "name_en": "Bioethics & Policy"
+        },
+        {
+          "key": "ewha_east_asian_studies",
+          "name_ko": "학과간협동과정 - 동아시아학연구",
+          "name_en": "East Asian Studies"
+        },
+        {
+          "key": "ewha_gifted_education",
+          "name_ko": "학과간협동과정 - 영재교육",
+          "name_en": "Gifted Education"
+        },
+        {
+          "key": "ewha_multicultural_intercultural_studies",
+          "name_ko": "학과간협동과정 - 다문화·상호문화",
+          "name_en": "Multicultural/Intercultural Studies"
+        },
+        {
+          "key": "ewha_ecocreative_studies",
+          "name_ko": "학과간협동과정 - 에코크리에이티브",
+          "name_en": "Eco-Creative Studies"
+        },
+        {
+          "key": "ewha_bioinformatics",
+          "name_ko": "학과간협동과정 - 바이오정보학",
+          "name_en": "Bioinformatics"
+        },
+        {
+          "key": "ewha_big_data_analytics",
+          "name_ko": "학과간협동과정 - 빅데이터분석학",
+          "name_en": "Big Data Analytics"
+        },
+        {
+          "key": "ewha_behavioral_socioeconomics",
+          "name_ko": "학과간협동과정 - 행동사회경제학",
+          "name_en": "Behavioral Socioeconomics"
+        },
+        {
+          "key": "ewha_social_economy",
+          "name_ko": "학과간협동과정 - 사회적경제",
+          "name_en": "Social Economy"
+        },
+        {
+          "key": "ewha_smart_curation",
+          "name_ko": "학과간협동과정 - 스마트큐레이션",
+          "name_en": "Smart Curation"
+        },
+        {
+          "key": "ewha_medical_informatics_computational_medicine",
+          "name_ko": "학과간협동과정 - 컴퓨터의학",
+          "name_en": "Medical Informatics (Computational Medicine)"
+        },
+        {
+          "key": "ewha_genetic_counseling",
+          "name_ko": "학과간협동과정 - 유전상담학",
+          "name_en": "Genetic Counseling"
+        },
+        {
+          "key": "ewha_asian_womens_studies",
+          "name_ko": "학과간협동과정 - 아시아여성학",
+          "name_en": "Asian Women’s Studies"
+        },
+        {
+          "key": "ewha_posthuman_convergence_humanities",
+          "name_ko": "학과간협동과정 - 포스트휴먼융합인문학",
+          "name_en": "Posthuman Convergence Humanities"
+        },
+        {
+          "key": "ewha_transformation_design",
+          "name_ko": "학과간협동과정 - 트랜스포메이션디자인",
+          "name_en": "Transformation Design"
+        },
+        {
+          "key": "ewha_media_art_humanities",
+          "name_ko": "학과간협동과정 - 미디어예술인문학",
+          "name_en": "Media Art Humanities"
+        },
+        {
+          "key": "ewha_visual_arts_interdisciplinary_program",
+          "name_ko": "학과간협동과정 - 영상예술협동과정",
+          "name_en": "Visual Arts Interdisciplinary Program"
+        },
+        {
+          "key": "ewha_history_education",
+          "name_ko": "역사교육전공",
+          "name_en": "History Education"
+        },
+        {
+          "key": "ewha_geography_education",
+          "name_ko": "지리교육전공",
+          "name_en": "Geography Education"
+        },
+        {
+          "key": "ewha_physics_education",
+          "name_ko": "물리교육전공",
+          "name_en": "Physics Education"
+        },
+        {
+          "key": "ewha_chemistry_education",
+          "name_ko": "화학교육전공",
+          "name_en": "Chemistry Education"
+        },
+        {
+          "key": "ewha_biology_education",
+          "name_ko": "생물교육전공",
+          "name_en": "Biology Education"
+        },
+        {
+          "key": "ewha_earth_science_education",
+          "name_ko": "지구과학교육전공",
+          "name_en": "Earth Science Education"
+        },
+        {
+          "key": "ewha_music_education",
+          "name_ko": "음악교육전공",
+          "name_en": "Music Education"
+        },
+        {
+          "key": "ewha_art_education",
+          "name_ko": "미술교육전공",
+          "name_en": "Art Education"
+        },
+        {
+          "key": "ewha_physical_education",
+          "name_ko": "체육교육전공",
+          "name_en": "Physical Education"
+        },
+        {
+          "key": "ewha_home_economics_education",
+          "name_ko": "가정과교육전공",
+          "name_en": "Home Economics Education"
+        },
+        {
+          "key": "ewha_moral_and_ethics_education",
+          "name_ko": "도덕·윤리교육전공",
+          "name_en": "Moral & Ethics Education"
+        },
+        {
+          "key": "ewha_english_language_education",
+          "name_ko": "영어교육전공",
+          "name_en": "English Language Education"
+        },
+        {
+          "key": "ewha_chinese_language_education",
+          "name_ko": "중국어교육전공",
+          "name_en": "Chinese Language Education"
+        },
+        {
+          "key": "ewha_environmental_education",
+          "name_ko": "환경교육전공",
+          "name_en": "Environmental Education"
+        },
+        {
+          "key": "ewha_software_education",
+          "name_ko": "소프트웨어교육전공",
+          "name_en": "Software Education"
+        },
+        {
+          "key": "ewha_educational_administration",
+          "name_ko": "교육행정전공",
+          "name_en": "Educational Administration"
+        },
+        {
+          "key": "ewha_curriculum_studies",
+          "name_ko": "교육과정전공",
+          "name_en": "Curriculum Studies"
+        },
+        {
+          "key": "ewha_counseling_psychology",
+          "name_ko": "상담심리전공",
+          "name_en": "Counseling Psychology"
+        },
+        {
+          "key": "educational_technology_and_hrd",
+          "name_ko": "교육공학·HRD전공",
+          "name_en": "Educational Technology & HRD"
+        },
+        {
+          "key": "ewha_teaching_korean_as_a_foreign_language",
+          "name_ko": "외국어로서의 한국어교육전공",
+          "name_en": "Teaching Korean as a Foreign Language"
+        },
+        {
+          "key": "ewha_music_therapy_education",
+          "name_ko": "음악치료교육전공",
+          "name_en": "Music Therapy Education"
+        },
+        {
+          "key": "ewha_art_therapy_education",
+          "name_ko": "미술치료교육전공",
+          "name_en": "Art Therapy Education"
+        },
+        {
+          "key": "ewha_nursing_education",
+          "name_ko": "간호교육전공",
+          "name_en": "Nursing Education"
+        },
+        {
+          "key": "ewha_ai_convergence_education",
+          "name_ko": "AI융합교육전공",
+          "name_en": "AI Convergence Education"
+        },
+        {
+          "key": "ewha_advertising_and_brand_design",
+          "name_ko": "광고·브랜드디자인전공",
+          "name_en": "Advertising & Brand Design"
+        },
+        {
+          "key": "ewha_spatial_and_lighting_design",
+          "name_ko": "공간·조명디자인전공",
+          "name_en": "Spatial & Lighting Design"
+        },
+        {
+          "key": "ewha_user_experience_design",
+          "name_ko": "UX디자인전공",
+          "name_en": "User Experience Design"
+        },
+        {
+          "key": "ewha_design_management",
+          "name_ko": "디자인매니지먼트전공",
+          "name_en": "Design Management"
+        },
+        {
+          "key": "ewha_service_design",
+          "name_ko": "서비스디자인전공",
+          "name_en": "Service Design"
+        },
+        {
+          "key": "ewha_craft_design",
+          "name_ko": "크래프트디자인전공",
+          "name_en": "Craft Design"
+        },
+        {
+          "key": "ewha_color_design_technology",
+          "name_ko": "컬러디자인테크놀로지전공",
+          "name_en": "Color Design Technology"
+        },
+        {
+          "key": "ewha_child_and_adolescent_welfare",
+          "name_ko": "아동·청소년복지학과",
+          "name_en": "Child & Adolescent Welfare"
+        },
+        {
+          "key": "ewha_theology",
+          "name_ko": "신학과",
+          "name_en": "Theology"
+        },
+        {
+          "key": "ewha_public_policy",
+          "name_ko": "공공정책학전공",
+          "name_en": "Public Policy"
+        },
+        {
+          "key": "ewha_arts_and_cultural_administration",
+          "name_ko": "문화예술행정학전공",
+          "name_en": "Arts & Cultural Administration"
+        },
+        {
+          "key": "ewha_archival_studies",
+          "name_ko": "기록관리학전공",
+          "name_en": "Archival Studies"
+        },
+        {
+          "key": "ewha_piano_pedagogy",
+          "name_ko": "피아노교수학전공",
+          "name_en": "Piano Pedagogy"
+        },
+        {
+          "key": "ewha_visual_media_music_film_music",
+          "name_ko": "영상음악전공",
+          "name_en": "Visual Media Music (Film Music)"
+        },
+        {
+          "key": "ewha_performing_arts_management",
+          "name_ko": "공연예술경영전공",
+          "name_en": "Performing Arts Management"
+        },
+        {
+          "key": "ewha_dance_performance_instruction",
+          "name_ko": "무용공연지도전공",
+          "name_en": "Dance Performance Instruction"
+        },
+        {
+          "key": "ewha_advanced_performance_media",
+          "name_ko": "첨단공연영상전공",
+          "name_en": "Advanced Performance Media"
+        },
+        {
+          "key": "ewha_clinical_pharmacy",
+          "name_ko": "임상약학전공",
+          "name_en": "Clinical Pharmacy"
+        },
+        {
+          "key": "ewha_clinical_nutrition",
+          "name_ko": "임상영양학전공",
+          "name_en": "Clinical Nutrition"
+        },
+        {
+          "key": "ewha_clinical_nursing",
+          "name_ko": "임상간호학전공",
+          "name_en": "Clinical Nursing"
+        },
+        {
+          "key": "ewha_health_policy_and_management",
+          "name_ko": "보건정책및관리전공",
+          "name_en": "Health Policy & Management"
+        },
+        {
+          "key": "ewha_convergence_biohealth",
+          "name_ko": "융합바이오헬스전공",
+          "name_en": "Convergence Biohealth"
+        },
+        {
+          "key": "ewha_biomedical_regulatory_science",
+          "name_ko": "바이오융합규제과학전공",
+          "name_en": "Biomedical Regulatory Science"
+        },
+        {
+          "key": "ewha_clinical_dentistry",
+          "name_ko": "임상치의학과",
+          "name_en": "Clinical Dentistry"
+        },
+        {
+          "key": "ewha_tesol_teaching_english_to_speakers_of_other_languages",
+          "name_ko": "TESOL학과",
+          "name_en": "TESOL (Teaching English to Speakers of Other Languages)"
+        },
+        {
+          "key": "ewha_international_chinese_language_education",
+          "name_ko": "국제중국어교육학과",
+          "name_en": "International Chinese Language Education"
+        },
+        {
+          "key": "ewha_korean_language_education_for_foreigners",
+          "name_ko": "한국어교육학과",
+          "name_en": "Korean Language Education (for Foreigners)"
+        },
+        {
+          "key": "ewha_international_japanese_language_education",
+          "name_ko": "국제일본어교육학과",
+          "name_en": "International Japanese Language Education"
+        },
+        {
+          "key": "ewha_data_science_integrated",
+          "name_ko": "데이터사이언스학과",
+          "name_en": "Data Science (Integrated)"
+        }
+      ]
+    },
+    {
+      "key": "snu",
+      "name_ko": "서울대학교",
+      "name_en": "Seoul National University",
+      "domains" : ["snu.ac.kr"],
+      "majors": [
+        {
+          "key": "snu_koreanlanguageandliterature",
+          "name_ko": "국어국문학과",
+          "name_en": "Korean Language and Literature"
+        },
+        {
+          "key": "snu_chineselanguageandliterature",
+          "name_ko": "중어중문학과",
+          "name_en": "Chinese Language and Literature"
+        },
+        {
+          "key": "snu_englishlanguageandliterature",
+          "name_ko": "영어영문학과",
+          "name_en": "English Language and Literature"
+        },
+        {
+          "key": "snu_frenchlanguageandliterature",
+          "name_ko": "불어불문학과",
+          "name_en": "French Language and Literature"
+        },
+        {
+          "key": "snu_germanlanguageandliterature",
+          "name_ko": "독어독문학과",
+          "name_en": "German Language and Literature"
+        },
+        {
+          "key": "snu_russianlanguageandliterature",
+          "name_ko": "노어노문학과",
+          "name_en": "Russian Language and Literature"
+        },
+        {
+          "key": "snu_spanishlanguageandliterature",
+          "name_ko": "서어서문학과",
+          "name_en": "Spanish Language and Literature"
+        },
+        {
+          "key": "snu_asianlanguagesandcivilizations",
+          "name_ko": "아시아언어문명학부",
+          "name_en": "Asian Languages and Civilizations"
+        },
+        {
+          "key": "snu_linguistics",
+          "name_ko": "언어학과",
+          "name_en": "Linguistics"
+        },
+        {
+          "key": "snu_history",
+          "name_ko": "역사학부",
+          "name_en": "History"
+        },
+        {
+          "key": "snu_philosophy",
+          "name_ko": "철학과",
+          "name_en": "Philosophy"
+        },
+        {
+          "key": "snu_religiousstudies",
+          "name_ko": "종교학과",
+          "name_en": "Religious Studies"
+        },
+        {
+          "key": "snu_aesthetics",
+          "name_ko": "미학과",
+          "name_en": "Aesthetics"
+        },
+        {
+          "key": "snu_archaeologyandarthistory",
+          "name_ko": "고고미술사학과",
+          "name_en": "Archaeology and Art History"
+        },
+        {
+          "key": "snu_koreanhistory",
+          "name_ko": "국사학과",
+          "name_en": "Korean History"
+        },
+        {
+          "key": "snu_asianhistory",
+          "name_ko": "동양사학과",
+          "name_en": "Asian History"
+        },
+        {
+          "key": "snu_westernhistory",
+          "name_ko": "서양사학과",
+          "name_en": "Western History"
+        },
+        {
+          "key": "snu_politicalscience",
+          "name_ko": "정치학",
+          "name_en": "Political Science"
+        },
+        {
+          "key": "snu_internationalrelations",
+          "name_ko": "외교학",
+          "name_en": "International Relations"
+        },
+        {
+          "key": "snu_economics",
+          "name_ko": "경제학",
+          "name_en": "Economics"
+        },
+        {
+          "key": "snu_sociology",
+          "name_ko": "사회학",
+          "name_en": "Sociology"
+        },
+        {
+          "key": "snu_anthropology",
+          "name_ko": "인류학",
+          "name_en": "Anthropology"
+        },
+        {
+          "key": "snu_psychology",
+          "name_ko": "심리학",
+          "name_en": "Psychology"
+        },
+        {
+          "key": "snu_geography",
+          "name_ko": "지리학",
+          "name_en": "Geography"
+        },
+        {
+          "key": "snu_socialwelfare",
+          "name_ko": "사회복지학",
+          "name_en": "Social Welfare"
+        },
+        {
+          "key": "snu_communication",
+          "name_ko": "언론정보학",
+          "name_en": "Communication"
+        },
+        {
+          "key": "snu_mathematicalsciences",
+          "name_ko": "수리과학부",
+          "name_en": "Mathematical Sciences"
+        },
+        {
+          "key": "snu_statistics",
+          "name_ko": "통계학과",
+          "name_en": "Statistics"
+        },
+        {
+          "key": "snu_physics",
+          "name_ko": "물리학",
+          "name_en": "Physics"
+        },
+        {
+          "key": "snu_astronomy",
+          "name_ko": "천문학",
+          "name_en": "Astronomy"
+        },
+        {
+          "key": "snu_chemistry",
+          "name_ko": "화학부",
+          "name_en": "Chemistry"
+        },
+        {
+          "key": "snu_biologicalsciences",
+          "name_ko": "생명과학부",
+          "name_en": "Biological Sciences"
+        },
+        {
+          "key": "snu_earthandenvironmentalsciences",
+          "name_ko": "지구환경과학부",
+          "name_en": "Earth and Environmental Sciences"
+        },
+        {
+          "key": "snu_sciencestudies",
+          "name_ko": "과학학과",
+          "name_en": "Science Studies"
+        },
+        {
+          "key": "snu_braincognitivesciences",
+          "name_ko": "뇌인지과학과",
+          "name_en": "Brain & Cognitive Sciences"
+        },
+        {
+          "key": "snu_nursing",
+          "name_ko": "간호학과",
+          "name_en": "Nursing"
+        },
+        {
+          "key": "snu_clinicalnursing",
+          "name_ko": "임상간호학과",
+          "name_en": "Clinical Nursing"
+        },
+        {
+          "key": "snu_businessadministration",
+          "name_ko": "경영학과",
+          "name_en": "Business Administration"
+        },
+        {
+          "key": "snu_civilandenvironmentalengineering",
+          "name_ko": "건설환경공학부",
+          "name_en": "Civil and Environmental Engineering"
+        },
+        {
+          "key": "snu_mechanicalengineering",
+          "name_ko": "기계공학부",
+          "name_en": "Mechanical Engineering"
+        },
+        {
+          "key": "snu_aerospaceengineering",
+          "name_ko": "항공우주공학과",
+          "name_en": "Aerospace Engineering"
+        },
+        {
+          "key": "snu_materialsscienceandengineering",
+          "name_ko": "재료공학부",
+          "name_en": "Materials Science and Engineering"
+        },
+        {
+          "key": "snu_electricalandcomputerengineering",
+          "name_ko": "전기·정보공학부",
+          "name_en": "Electrical and Computer Engineering"
+        },
+        {
+          "key": "snu_computerscienceandengineering",
+          "name_ko": "컴퓨터공학부",
+          "name_en": "Computer Science and Engineering"
+        },
+        {
+          "key": "snu_chemicalandbiologicalengineering",
+          "name_ko": "화학생물공학부",
+          "name_en": "Chemical and Biological Engineering"
+        },
+        {
+          "key": "snu_architecture",
+          "name_ko": "건축학과",
+          "name_en": "Architecture"
+        },
+        {
+          "key": "snu_industrialengineering",
+          "name_ko": "산업공학과",
+          "name_en": "Industrial Engineering"
+        },
+        {
+          "key": "snu_energyresourcesengineering",
+          "name_ko": "에너지자원공학과",
+          "name_en": "Energy Resources Engineering"
+        },
+        {
+          "key": "snu_nuclearengineering",
+          "name_ko": "원자핵공학과",
+          "name_en": "Nuclear Engineering"
+        },
+        {
+          "key": "snu_navalarchitectureandoceanengineering",
+          "name_ko": "조선해양공학과",
+          "name_en": "Naval Architecture and Ocean Engineering"
+        },
+        {
+          "key": "snu_plantscience",
+          "name_ko": "식물생산과학부",
+          "name_en": "Plant Science"
+        },
+        {
+          "key": "snu_forestsciences",
+          "name_ko": "산림과학부",
+          "name_en": "Forest Sciences"
+        },
+        {
+          "key": "snu_appliedbiologyandchemistry",
+          "name_ko": "응용생물화학부",
+          "name_en": "Applied Biology and Chemistry"
+        },
+        {
+          "key": "snu_foodandanimalbiotechnology",
+          "name_ko": "식품·동물생명공학부",
+          "name_en": "Food and Animal Biotechnology"
+        },
+        {
+          "key": "snu_biosystemsandbiomaterialsscienceandengineering",
+          "name_ko": "바이오시스템·소재학부",
+          "name_en": "Biosystems and Biomaterials Science and Engineering"
+        },
+        {
+          "key": "snu_landscapearchitectureandruralsystemsengineering",
+          "name_ko": "조경·지역시스템공학부",
+          "name_en": "Landscape Architecture and Rural Systems Engineering"
+        },
+        {
+          "key": "snu_agricultureforestryandbioresources",
+          "name_ko": "농림생물자원학부",
+          "name_en": "Agriculture, Forestry and Bioresources"
+        },
+        {
+          "key": "snu_agriculturalbiotechnology",
+          "name_ko": "농생명공학부",
+          "name_en": "Agricultural Biotechnology"
+        },
+        {
+          "key": "snu_agriculturaleconomicsandruraldevelopment",
+          "name_ko": "농경제사회학부",
+          "name_en": "Agricultural Economics and Rural Development"
+        },
+        {
+          "key": "snu_smartsystemsscience",
+          "name_ko": "스마트시스템과학과",
+          "name_en": "Smart Systems Science"
+        },
+        {
+          "key": "snu_biosystemsengineering",
+          "name_ko": "바이오시스템공학과",
+          "name_en": "Biosystems Engineering"
+        },
+        {
+          "key": "snu_vocationaleducationandworkforcedevelopment",
+          "name_ko": "산업인력개발학과",
+          "name_en": "Vocational Education and Workforce Development"
+        },
+        {
+          "key": "snu_foodtechnology",
+          "name_ko": "푸드테크학과",
+          "name_en": "Food Technology"
+        },
+        {
+          "key": "snu_orientalpainting",
+          "name_ko": "동양화과",
+          "name_en": "Oriental Painting"
+        },
+        {
+          "key": "snu_westernpainting",
+          "name_ko": "서양화과",
+          "name_en": "Western Painting"
+        },
+        {
+          "key": "snu_sculpture",
+          "name_ko": "조소과",
+          "name_en": "Sculpture"
+        },
+        {
+          "key": "snu_crafts",
+          "name_ko": "공예과",
+          "name_en": "Crafts"
+        },
+        {
+          "key": "snu_design",
+          "name_ko": "디자인과",
+          "name_en": "Design"
+        },
+        {
+          "key": "snu_education",
+          "name_ko": "교육학과",
+          "name_en": "Education"
+        },
+        {
+          "key": "snu_koreanlanguageeducation",
+          "name_ko": "국어교육과",
+          "name_en": "Korean Language Education"
+        },
+        {
+          "key": "snu_englishlanguageeducation",
+          "name_ko": "영어교육과",
+          "name_en": "English Language Education"
+        },
+        {
+          "key": "snu_frenchlanguageeducation",
+          "name_ko": "불어교육과",
+          "name_en": "French Language Education"
+        },
+        {
+          "key": "snu_germanlanguageeducation",
+          "name_ko": "독어교육과",
+          "name_en": "German Language Education"
+        },
+        {
+          "key": "snu_socialstudieseducation",
+          "name_ko": "사회교육과",
+          "name_en": "Social Studies Education"
+        },
+        {
+          "key": "snu_historyeducation",
+          "name_ko": "역사교육과",
+          "name_en": "History Education"
+        },
+        {
+          "key": "snu_geographyeducation",
+          "name_ko": "지리교육과",
+          "name_en": "Geography Education"
+        },
+        {
+          "key": "snu_ethicseducation",
+          "name_ko": "윤리교육과",
+          "name_en": "Ethics Education"
+        },
+        {
+          "key": "snu_mathematicseducation",
+          "name_ko": "수학교육과",
+          "name_en": "Mathematics Education"
+        },
+        {
+          "key": "snu_physicseducation",
+          "name_ko": "물리교육과",
+          "name_en": "Physics Education"
+        },
+        {
+          "key": "snu_chemistryeducation",
+          "name_ko": "화학교육과",
+          "name_en": "Chemistry Education"
+        },
+        {
+          "key": "snu_biologyeducation",
+          "name_ko": "생물교육과",
+          "name_en": "Biology Education"
+        },
+        {
+          "key": "snu_earthscienceeducation",
+          "name_ko": "지구과학교육과",
+          "name_en": "Earth Science Education"
+        },
+        {
+          "key": "snu_physicaleducation",
+          "name_ko": "체육교육과",
+          "name_en": "Physical Education"
+        },
+        {
+          "key": "snu_consumerstudies",
+          "name_ko": "소비자학과",
+          "name_en": "Consumer Studies"
+        },
+        {
+          "key": "snu_childandfamilystudies",
+          "name_ko": "아동가족학과",
+          "name_en": "Child and Family Studies"
+        },
+        {
+          "key": "snu_foodandnutrition",
+          "name_ko": "식품영양학과",
+          "name_en": "Food and Nutrition"
+        },
+        {
+          "key": "snu_clothingandtextiles",
+          "name_ko": "의류학과",
+          "name_en": "Clothing and Textiles"
+        },
+        {
+          "key": "snu_preveterinarymedicine",
+          "name_ko": "수의예과",
+          "name_en": "Pre-Veterinary Medicine"
+        },
+        {
+          "key": "snu_veterinarymedicine",
+          "name_ko": "수의학과",
+          "name_en": "Veterinary Medicine"
+        },
+        {
+          "key": "snu_pharmacy",
+          "name_ko": "약학과",
+          "name_en": "Pharmacy"
+        },
+        {
+          "key": "snu_pharmaceuticalsciences",
+          "name_ko": "제약학과",
+          "name_en": "Pharmaceutical Sciences"
+        },
+        {
+          "key": "snu_vocalmusic",
+          "name_ko": "성악과",
+          "name_en": "Vocal Music"
+        },
+        {
+          "key": "snu_composition",
+          "name_ko": "작곡과",
+          "name_en": "Composition"
+        },
+        {
+          "key": "snu_musicology",
+          "name_ko": "음악학과",
+          "name_en": "Musicology"
+        },
+        {
+          "key": "snu_piano",
+          "name_ko": "피아노과",
+          "name_en": "Piano"
+        },
+        {
+          "key": "snu_orchestralinstruments",
+          "name_ko": "관현악과",
+          "name_en": "Orchestral Instruments"
+        },
+        {
+          "key": "snu_koreantraditionalmusic",
+          "name_ko": "국악과",
+          "name_en": "Korean Traditional Music"
+        },
+        {
+          "key": "snu_premedicine",
+          "name_ko": "의예과",
+          "name_en": "Pre-Medicine"
+        },
+        {
+          "key": "snu_medicine",
+          "name_ko": "의학과",
+          "name_en": "Medicine"
+        },
+        {
+          "key": "snu_biomedicalsciences",
+          "name_ko": "의과학과",
+          "name_en": "Biomedical Sciences"
+        },
+        {
+          "key": "snu_humansystemsmedicine",
+          "name_ko": "휴먼시스템의학과",
+          "name_en": "Human Systems Medicine"
+        },
+        {
+          "key": "snu_medicaldeviceindustry",
+          "name_ko": "의료기기산업학과",
+          "name_en": "Medical Device Industry"
+        },
+        {
+          "key": "snu_clinicalmedicalscience",
+          "name_ko": "임상의과학과",
+          "name_en": "Clinical Medical Science"
+        },
+        {
+          "key": "snu_liberalstudies",
+          "name_ko": "자유전공학부",
+          "name_en": "Liberal Studies"
+        },
+        {
+          "key": "snu_advancedconvergence",
+          "name_ko": "첨단융합학부",
+          "name_en": "Advanced Convergence"
+        },
+        {
+          "key": "snu_dentistry",
+          "name_ko": "치의학과",
+          "name_en": "Dentistry"
+        },
+        {
+          "key": "snu_dentalscience",
+          "name_ko": "치의과학과",
+          "name_en": "Dental Science"
+        },
+        {
+          "key": "snu_convergencedentistry",
+          "name_ko": "융합치의학과",
+          "name_en": "Convergence Dentistry"
+        },
+        {
+          "key": "snu_law",
+          "name_ko": "법학",
+          "name_en": "Law"
+        },
+        {
+          "key": "snu_publichealth",
+          "name_ko": "보건학과",
+          "name_en": "Public Health"
+        },
+        {
+          "key": "snu_environmentalhealth",
+          "name_ko": "환경보건학과",
+          "name_en": "Environmental Health"
+        },
+        {
+          "key": "snu_publicadministration",
+          "name_ko": "행정학과",
+          "name_en": "Public Administration"
+        },
+        {
+          "key": "snu_publicenterprisepolicy",
+          "name_ko": "공기업정책학과",
+          "name_en": "Public Enterprise Policy"
+        },
+        {
+          "key": "snu_environmentalplanning",
+          "name_ko": "환경계획학과",
+          "name_en": "Environmental Planning"
+        },
+        {
+          "key": "snu_environmentaldesign",
+          "name_ko": "환경설계학과",
+          "name_en": "Environmental Design"
+        },
+        {
+          "key": "snu_internationalstudies",
+          "name_ko": "국제학과",
+          "name_en": "International Studies"
+        },
+        {
+          "key": "snu_internationalagriculturaltechnology",
+          "name_ko": "국제농업기술학과",
+          "name_en": "International Agricultural Technology"
+        },
+        {
+          "key": "snu_molecularmedicineandbiopharmaceuticalsciences",
+          "name_ko": "분자의학및바이오제약학과",
+          "name_en": "Molecular Medicine and Biopharmaceutical Sciences"
+        },
+        {
+          "key": "snu_appliedbioengineering",
+          "name_ko": "응용바이오공학과",
+          "name_en": "Applied Bioengineering"
+        },
+        {
+          "key": "snu_intelligentinformationconvergence",
+          "name_ko": "지능정보융합학과",
+          "name_en": "Intelligent Information Convergence"
+        },
+        {
+          "key": "snu_mathematicalinformatics",
+          "name_ko": "수리정보과학과",
+          "name_en": "Mathematical Informatics"
+        },
+        {
+          "key": "snu_healthcareconvergence",
+          "name_ko": "헬스케어융합학과",
+          "name_en": "Healthcare Convergence"
+        },
+        {
+          "key": "snu_appliedengineering",
+          "name_ko": "응용공학과",
+          "name_en": "Applied Engineering"
+        },
+        {
+          "key": "snu_datascience",
+          "name_ko": "데이터사이언스학과",
+          "name_en": "Data Science"
+        },
+        {
+          "key": "snu_globalmba",
+          "name_ko": "Global MBA",
+          "name_en": "Global MBA"
+        },
+        {
+          "key": "snu_snumba",
+          "name_ko": "SNU MBA",
+          "name_en": "SNU MBA"
+        },
+        {
+          "key": "snu_executivemba",
+          "name_ko": "EMBA",
+          "name_en": "Executive MBA"
+        }
+      ]
+    },
+    {
+      "key": "postech",
+      "name_ko": "포항공과대학교",
+      "name_en": "Pohang University of Science and Technology",
+      "domains" : ["postech.ac.kr"],
+      "majors": [
+        {
+          "key": "postech_mathematics",
+          "name_ko": "수학과",
+          "name_en": "Mathematics"
+        },
+        {
+          "key": "postech_physics",
+          "name_ko": "물리학과",
+          "name_en": "Physics"
+        },
+        {
+          "key": "postech_chemistry",
+          "name_ko": "화학과",
+          "name_en": "Chemistry"
+        },
+        {
+          "key": "postech_lifesciences",
+          "name_ko": "생명과학과",
+          "name_en": "Life Sciences"
+        },
+        {
+          "key": "postech_materialsscienceengineering",
+          "name_ko": "신소재공학과",
+          "name_en": "Materials Science & Engineering"
+        },
+        {
+          "key": "postech_mechanicalengineering",
+          "name_ko": "기계공학과",
+          "name_en": "Mechanical Engineering"
+        },
+        {
+          "key": "postech_industrialmanagementengineering",
+          "name_ko": "산업경영공학과",
+          "name_en": "Industrial & Management Engineering"
+        },
+        {
+          "key": "postech_chemicalengineering",
+          "name_ko": "화학공학과",
+          "name_en": "Chemical Engineering"
+        },
+        {
+          "key": "postech_electricalengineering",
+          "name_ko": "전자전기공학과",
+          "name_en": "Electrical Engineering"
+        },
+        {
+          "key": "postech_computerscienceengineering",
+          "name_ko": "컴퓨터공학과",
+          "name_en": "Computer Science & Engineering"
+        },
+        {
+          "key": "postech_semiconductorengineering",
+          "name_ko": "반도체공학과",
+          "name_en": "Semiconductor Engineering"
+        },
+        {
+          "key": "postech_convergenceitengineeringcite",
+          "name_ko": "IT융합공학과",
+          "name_en": "Convergence IT Engineering (CiTE)"
+        },
+        {
+          "key": "postech_environmentalscienceengineering",
+          "name_ko": "환경공학부",
+          "name_en": "Environmental Science & Engineering"
+        },
+        {
+          "key": "postech_graduateschoolofartificialintelligence",
+          "name_ko": "인공지능대학원",
+          "name_en": "Graduate School of Artificial Intelligence"
+        },
+        {
+          "key": "postech_divisionofadvancednuclearengineering",
+          "name_ko": "첨단원자력공학부",
+          "name_en": "Division of Advanced Nuclear Engineering"
+        },
+        {
+          "key": "postech_ferrousecomaterialstechnology",
+          "name_ko": "친환경소재학과",
+          "name_en": "Ferrous & Eco Materials Technology"
+        },
+        {
+          "key": "postech_batteryengineering",
+          "name_ko": "배터리공학과",
+          "name_en": "Battery Engineering"
+        },
+        {
+          "key": "postech_graduateschoolofinformationtechnology",
+          "name_ko": "정보통신대학원",
+          "name_en": "Graduate School of Information Technology"
+        },
+        {
+          "key": "postech_divisionofinterdisciplinarybiosciencebioengineering",
+          "name_ko": "시스템생명공학부",
+          "name_en": "Division of Interdisciplinary Bioscience & Bioengineering"
+        },
+        {
+          "key": "postech_divisionofadvancedmaterialsscience",
+          "name_ko": "첨단재료과학부",
+          "name_en": "Division of Advanced Materials Science"
+        },
+        {
+          "key": "postech_majorinsocialdatascience",
+          "name_ko": "소셜데이터사이언스전공",
+          "name_en": "Major in Social Data Science"
+        },
+        {
+          "key": "postech_majorinmedicalscienceandengineering",
+          "name_ko": "의과학전공",
+          "name_en": "Major in Medical Science and Engineering"
+        },
+        {
+          "key": "postech_majorinmanagementscience",
+          "name_ko": "경영과학전공",
+          "name_en": "Major in Management Science"
+        },
+        {
+          "key": "postech_majorindefensescienceandtechnology",
+          "name_ko": "국방과학기술전공",
+          "name_en": "Major in Defense Science and Technology"
+        },
+        {
+          "key": "postech_majorinconvergencefoodtechnology",
+          "name_ko": "푸드테크융합전공",
+          "name_en": "Major in Convergence Food Technology"
+        },
+        {
+          "key": "postech_majorinquantuminformationscience",
+          "name_ko": "양자정보과학전공",
+          "name_en": "Major in Quantum Information Science"
+        },
+        {
+          "key": "postech_majorinindustrialdatascience",
+          "name_ko": "산업데이터사이언스전공",
+          "name_en": "Major in Industrial Data Science"
+        },
+        {
+          "key": "postech_graduateschoolofsemiconductortechnology",
+          "name_ko": "반도체대학원",
+          "name_en": "Graduate School of Semiconductor Technology"
+        }
+      ]
+    },
+    {
+      "key": "yonsei",
+      "name_ko": "연세대학교",
+      "name_en": "Yonsei University",
+      "domains" : ["yonsei.ac.kr"],
+      "majors": [
+        {
+          "key": "yonsei_aisemiconductorengineering",
+          "name_ko": "AI반도체학",
+          "name_en": "AI Semiconductor Engineering"
+        },
+        {
+          "key": "yonsei_eastasianeconomybusiness",
+          "name_ko": "동아시아경제경영학",
+          "name_en": "East Asian Economy & Business"
+        },
+        {
+          "key": "yonsei_eastasianpoliticsculture",
+          "name_ko": "동아시아정치문화학",
+          "name_en": "East Asian Politics & Culture"
+        },
+        {
+          "key": "yonsei_itconvergenceengineering",
+          "name_ko": "IT융합공학전공",
+          "name_en": "IT Convergence Engineering"
+        },
+        {
+          "key": "yonsei_nursing",
+          "name_ko": "간호학",
+          "name_en": "Nursing"
+        },
+        {
+          "key": "yonsei_civilenvironmentalengineering",
+          "name_ko": "건설환경공학",
+          "name_en": "Civil & Environmental Engineering"
+        },
+        {
+          "key": "yonsei_architecturalengineering",
+          "name_ko": "건축공학",
+          "name_en": "Architectural Engineering"
+        },
+        {
+          "key": "yonsei_businessadministration",
+          "name_ko": "경영학",
+          "name_en": "Business Administration"
+        },
+        {
+          "key": "yonsei_economics",
+          "name_ko": "경제학",
+          "name_en": "Economics"
+        },
+        {
+          "key": "yonsei_computationalscienceengineering",
+          "name_ko": "계산과학공학",
+          "name_en": "Computational Science & Engineering"
+        },
+        {
+          "key": "yonsei_scienceeducation",
+          "name_ko": "과학교육",
+          "name_en": "Science Education"
+        },
+        {
+          "key": "yonsei_sciencetechnologypolicy",
+          "name_ko": "과학기술과정책",
+          "name_en": "Science, Technology & Policy"
+        },
+        {
+          "key": "yonsei_orchestralinstruments",
+          "name_ko": "관현악과",
+          "name_en": "Orchestral Instruments"
+        },
+        {
+          "key": "yonsei_educationaltechnology",
+          "name_ko": "교육공학",
+          "name_en": "Educational Technology"
+        },
+        {
+          "key": "yonsei_education",
+          "name_ko": "교육학",
+          "name_en": "Education"
+        },
+        {
+          "key": "yonsei_educationaladministration",
+          "name_ko": "교육행정",
+          "name_en": "Educational Administration"
+        },
+        {
+          "key": "yonsei_churchmusic",
+          "name_ko": "교회음악과",
+          "name_en": "Church Music"
+        },
+        {
+          "key": "yonsei_oralhealth",
+          "name_ko": "구강보건학",
+          "name_en": "Oral Health"
+        },
+        {
+          "key": "yonsei_koreanlanguageeducation",
+          "name_ko": "국어교육",
+          "name_en": "Korean Language Education"
+        },
+        {
+          "key": "yonsei_koreanlanguageliterature",
+          "name_ko": "국어국문학",
+          "name_en": "Korean Language & Literature"
+        },
+        {
+          "key": "yonsei_internationalrelations",
+          "name_ko": "국제관계학",
+          "name_en": "International Relations"
+        },
+        {
+          "key": "yonsei_internationalcommerce",
+          "name_ko": "국제통상",
+          "name_en": "International Commerce"
+        },
+        {
+          "key": "yonsei_internationalstudies",
+          "name_ko": "국제학",
+          "name_en": "International Studies"
+        },
+        {
+          "key": "yonsei_globalindustrymanagement",
+          "name_ko": "글로벌산업경영",
+          "name_en": "Global Industry & Management"
+        },
+        {
+          "key": "yonsei_globalpublicadministration",
+          "name_ko": "글로벌행정학",
+          "name_en": "Global Public Administration"
+        },
+        {
+          "key": "yonsei_mechanicalengineering",
+          "name_ko": "기계공학",
+          "name_en": "Mechanical Engineering"
+        },
+        {
+          "key": "yonsei_technologypolicy",
+          "name_ko": "기술정책학",
+          "name_en": "Technology Policy"
+        },
+        {
+          "key": "yonsei_climatechangeenergyconvergencetechnology",
+          "name_ko": "기후변화에너지융합기술",
+          "name_en": "Climate Change & Energy Convergence Technology"
+        },
+        {
+          "key": "yonsei_nanoscienceengineering",
+          "name_ko": "나노과학공학",
+          "name_en": "Nano Science & Engineering"
+        },
+        {
+          "key": "yonsei_russianlanguageliterature",
+          "name_ko": "노어노문학",
+          "name_en": "Russian Language & Literature"
+        },
+        {
+          "key": "yonsei_multiculturalinternationaleducation",
+          "name_ko": "다문화국제이해교육",
+          "name_en": "Multicultural & International Education"
+        },
+        {
+          "key": "yonsei_atmosphericsciences",
+          "name_ko": "대기과학",
+          "name_en": "Atmospheric Sciences"
+        },
+        {
+          "key": "yonsei_datascience",
+          "name_ko": "데이터사이언스학",
+          "name_en": "Data Science"
+        },
+        {
+          "key": "yonsei_urbanengineering",
+          "name_ko": "도시공학",
+          "name_en": "Urban Engineering"
+        },
+        {
+          "key": "yonsei_germanlanguageliterature",
+          "name_ko": "독어독문학",
+          "name_en": "German Language & Literature"
+        },
+        {
+          "key": "yonsei_displayconvergenceengineering",
+          "name_ko": "디스플레이융합공학",
+          "name_en": "Display Convergence Engineering"
+        },
+        {
+          "key": "yonsei_designmanagement",
+          "name_ko": "디자인경영학",
+          "name_en": "Design Management"
+        },
+        {
+          "key": "yonsei_digitalmediadesign",
+          "name_ko": "디지털미디어디자인",
+          "name_en": "Digital Media Design"
+        },
+        {
+          "key": "yonsei_digitalconvergenceengineering",
+          "name_ko": "디지털융합엔지니어링학",
+          "name_en": "Digital Convergence Engineering"
+        },
+        {
+          "key": "yonsei_digitalhealthcare",
+          "name_ko": "디지털헬스케어학",
+          "name_en": "Digital Healthcare"
+        },
+        {
+          "key": "yonsei_mobilitysystemsconvergence",
+          "name_ko": "모빌리티시스템융합",
+          "name_en": "Mobility Systems Convergence"
+        },
+        {
+          "key": "yonsei_libraryinformationscience",
+          "name_ko": "문헌정보학",
+          "name_en": "Library & Information Science"
+        },
+        {
+          "key": "yonsei_culturedesignmanagement",
+          "name_ko": "문화·디자인경영",
+          "name_en": "Culture & Design Management"
+        },
+        {
+          "key": "yonsei_culturalmedia",
+          "name_ko": "문화미디어",
+          "name_en": "Cultural Media"
+        },
+        {
+          "key": "yonsei_culturalanthropology",
+          "name_ko": "문화인류학",
+          "name_en": "Cultural Anthropology"
+        },
+        {
+          "key": "yonsei_culturalstudies",
+          "name_ko": "문화학",
+          "name_en": "Cultural Studies"
+        },
+        {
+          "key": "yonsei_physicsengineeringphysics",
+          "name_ko": "물리및공학물리학",
+          "name_en": "Physics & Engineering Physics"
+        },
+        {
+          "key": "yonsei_physicaltherapy",
+          "name_ko": "물리치료학",
+          "name_en": "Physical Therapy"
+        },
+        {
+          "key": "yonsei_physics",
+          "name_ko": "물리학",
+          "name_en": "Physics"
+        },
+        {
+          "key": "yonsei_bioengineering",
+          "name_ko": "바이오공학",
+          "name_en": "Bioengineering"
+        },
+        {
+          "key": "yonsei_biolivingengineering",
+          "name_ko": "바이오생활공학",
+          "name_en": "Bio & Living Engineering"
+        },
+        {
+          "key": "yonsei_bioconvergence",
+          "name_ko": "바이오융합",
+          "name_en": "Bio-Convergence"
+        },
+        {
+          "key": "yonsei_radiologicalconvergenceengineering",
+          "name_ko": "방사선융합공학",
+          "name_en": "Radiological Convergence Engineering"
+        },
+        {
+          "key": "yonsei_batteryengineering",
+          "name_ko": "배터리공학",
+          "name_en": "Battery Engineering"
+        },
+        {
+          "key": "yonsei_law",
+          "name_ko": "법학",
+          "name_en": "Law"
+        },
+        {
+          "key": "yonsei_healthcarestudies",
+          "name_ko": "보건의료학",
+          "name_en": "Healthcare Studies"
+        },
+        {
+          "key": "yonsei_publichealth",
+          "name_ko": "보건학",
+          "name_en": "Public Health"
+        },
+        {
+          "key": "yonsei_healthadministration",
+          "name_ko": "보건행정학",
+          "name_en": "Health Administration"
+        },
+        {
+          "key": "yonsei_frenchlanguageliterature",
+          "name_ko": "불어불문학",
+          "name_en": "French Language & Literature"
+        },
+        {
+          "key": "yonsei_comparativeliterature",
+          "name_ko": "비교문학",
+          "name_en": "Comparative Literature"
+        },
+        {
+          "key": "yonsei_comparativeliteratureculture",
+          "name_ko": "비교문학과문화",
+          "name_en": "Comparative Literature & Culture"
+        },
+        {
+          "key": "yonsei_history",
+          "name_ko": "사학",
+          "name_en": "History"
+        },
+        {
+          "key": "yonsei_socialstudieseducation",
+          "name_ko": "사회교육",
+          "name_en": "Social Studies Education"
+        },
+        {
+          "key": "yonsei_socialwelfarepolicy",
+          "name_ko": "사회복지정책",
+          "name_en": "Social Welfare Policy"
+        },
+        {
+          "key": "yonsei_socialwelfare",
+          "name_ko": "사회복지학",
+          "name_en": "Social Welfare"
+        },
+        {
+          "key": "yonsei_sociology",
+          "name_ko": "사회학",
+          "name_en": "Sociology"
+        },
+        {
+          "key": "yonsei_industrialengineering",
+          "name_ko": "산업공학",
+          "name_en": "Industrial Engineering"
+        },
+        {
+          "key": "yonsei_biotechnology",
+          "name_ko": "생명공학",
+          "name_en": "Biotechnology"
+        },
+        {
+          "key": "yonsei_biologicalsciencetechnology",
+          "name_ko": "생명과학기술학",
+          "name_en": "Biological Science & Technology"
+        },
+        {
+          "key": "yonsei_lifesciencebiotechnology",
+          "name_ko": "생명과학및생명공학",
+          "name_en": "Life Science & Biotechnology"
+        },
+        {
+          "key": "yonsei_department_of_bioengineering",
+          "name_ko": "생체공학",
+          "name_en": "Bioengineering"
+        },
+        {
+          "key": "yonsei_biochemistry",
+          "name_ko": "생화학",
+          "name_en": "Biochemistry"
+        },
+        {
+          "key": "yonsei_lifestyledesign",
+          "name_ko": "생활디자인학",
+          "name_en": "Lifestyle Design"
+        },
+        {
+          "key": "yonsei_vocalmusic",
+          "name_ko": "성악과",
+          "name_en": "Vocal Music"
+        },
+        {
+          "key": "yonsei_software",
+          "name_ko": "소프트웨어학",
+          "name_en": "Software"
+        },
+        {
+          "key": "yonsei_mathematics",
+          "name_ko": "수학",
+          "name_en": "Mathematics"
+        },
+        {
+          "key": "yonsei_mathematicseducation",
+          "name_ko": "수학교육",
+          "name_en": "Mathematics Education"
+        },
+        {
+          "key": "yonsei_sportsindustrystudies",
+          "name_ko": "스포츠응용산업학",
+          "name_en": "Sports Industry Studies"
+        },
+        {
+          "key": "yonsei_systemsemiconductorengineering",
+          "name_ko": "시스템반도체공학",
+          "name_en": "System Semiconductor Engineering"
+        },
+        {
+          "key": "yonsei_systemsbiology",
+          "name_ko": "시스템생물학",
+          "name_en": "Systems Biology"
+        },
+        {
+          "key": "yonsei_foodnutrition",
+          "name_ko": "식품영양학",
+          "name_en": "Food & Nutrition"
+        },
+        {
+          "key": "yonsei_materialsscienceengineering",
+          "name_ko": "신소재공학",
+          "name_en": "Materials Science & Engineering"
+        },
+        {
+          "key": "yonsei_theology",
+          "name_ko": "신학",
+          "name_en": "Theology"
+        },
+        {
+          "key": "yonsei_interiorarchitecture",
+          "name_ko": "실내건축학",
+          "name_en": "Interior Architecture"
+        },
+        {
+          "key": "yonsei_psychologicalscience",
+          "name_ko": "심리과학",
+          "name_en": "Psychological Science"
+        },
+        {
+          "key": "yonsei_psychology",
+          "name_ko": "심리학",
+          "name_en": "Psychology"
+        },
+        {
+          "key": "yonsei_childandfamilystudies",
+          "name_ko": "아동·가족학",
+          "name_en": "Child & Family Studies"
+        },
+        {
+          "key": "yonsei_childfamilystudies",
+          "name_ko": "아동가족학",
+          "name_en": "Child & Family Studies"
+        },
+        {
+          "key": "yonsei_asianstudies",
+          "name_ko": "아시아학",
+          "name_en": "Asian Studies"
+        },
+        {
+          "key": "yonsei_pharmacy",
+          "name_ko": "약학",
+          "name_en": "Pharmacy"
+        },
+        {
+          "key": "yonsei_mediaprfilm",
+          "name_ko": "언론홍보영상학부",
+          "name_en": "Media, PR & Film"
+        },
+        {
+          "key": "yonsei_journalismmasscommunication",
+          "name_ko": "언론홍보학",
+          "name_en": "Journalism & Mass Communication"
+        },
+        {
+          "key": "yonsei_speechlanguagepathology",
+          "name_ko": "언어병리학",
+          "name_en": "Speech-Language Pathology"
+        },
+        {
+          "key": "yonsei_linguisticinformatics",
+          "name_ko": "언어정보학",
+          "name_en": "Linguistic Informatics"
+        },
+        {
+          "key": "yonsei_energyenvironmentalscienceengineering",
+          "name_ko": "에너지환경공학",
+          "name_en": "Energy & Environmental Science & Engineering"
+        },
+        {
+          "key": "yonsei_historyeducation",
+          "name_ko": "역사교육",
+          "name_en": "History Education"
+        },
+        {
+          "key": "yonsei_historyculture",
+          "name_ko": "역사문화학",
+          "name_en": "History & Culture"
+        },
+        {
+          "key": "yonsei_englishlanguageeducation",
+          "name_ko": "영어교육",
+          "name_en": "English Language Education"
+        },
+        {
+          "key": "yonsei_englishlanguageliterature",
+          "name_ko": "영어영문학",
+          "name_en": "English Language & Literature"
+        },
+        {
+          "key": "yonsei_spacedefenseconvergence",
+          "name_ko": "우주국방융합",
+          "name_en": "Space & Defense Convergence"
+        },
+        {
+          "key": "yonsei_convergencesemiconductorengineering",
+          "name_ko": "융합반도체공학",
+          "name_en": "Convergence Semiconductor Engineering"
+        },
+        {
+          "key": "yonsei_appliedinformationengineering",
+          "name_ko": "응용정보공학",
+          "name_en": "Applied Information Engineering"
+        },
+        {
+          "key": "yonsei_appliedstatistics",
+          "name_ko": "응용통계학",
+          "name_en": "Applied Statistics"
+        },
+        {
+          "key": "yonsei_biomedicalengineering",
+          "name_ko": "의공학",
+          "name_en": "Biomedical Engineering"
+        },
+        {
+          "key": "yonsei_medicallawethics",
+          "name_ko": "의료법윤리학",
+          "name_en": "Medical Law & Ethics"
+        },
+        {
+          "key": "yonsei_medicalimagingradiologicalscience",
+          "name_ko": "의료영상및방사선과학",
+          "name_en": "Medical Imaging & Radiological Science"
+        },
+        {
+          "key": "yonsei_clothingtextiles",
+          "name_ko": "의류환경학",
+          "name_en": "Clothing & Textiles"
+        },
+        {
+          "key": "yonsei_premedicine",
+          "name_ko": "의예과",
+          "name_en": "Pre-medicine"
+        },
+        {
+          "key": "yonsei_medicine",
+          "name_ko": "의학",
+          "name_en": "Medicine"
+        },
+        {
+          "key": "yonsei_medicalinformaticsstatistics",
+          "name_ko": "의학전산통계학",
+          "name_en": "Medical Informatics & Statistics"
+        },
+        {
+          "key": "yonsei_secondarybatteryconvergenceengineering",
+          "name_ko": "이차전지융합공학",
+          "name_en": "Secondary Battery Convergence Engineering"
+        },
+        {
+          "key": "yonsei_satellitesystemsengineering",
+          "name_ko": "인공위성시스템학",
+          "name_en": "Satellite Systems Engineering"
+        },
+        {
+          "key": "yonsei_artificialintelligencesystems",
+          "name_ko": "인공지능시스템학과",
+          "name_en": "Artificial Intelligence Systems"
+        },
+        {
+          "key": "yonsei_aiconvergence",
+          "name_ko": "인공지능융합",
+          "name_en": "AI Convergence"
+        },
+        {
+          "key": "yonsei_artificialintelligence",
+          "name_ko": "인공지능학과",
+          "name_en": "Artificial Intelligence"
+        },
+        {
+          "key": "yonsei_medicalhumanitiessocialmedicine",
+          "name_ko": "인문사회의학",
+          "name_en": "Medical Humanities & Social Medicine"
+        },
+        {
+          "key": "yonsei_cognitivescience",
+          "name_ko": "인지과학",
+          "name_en": "Cognitive Science"
+        },
+        {
+          "key": "yonsei_clinicallaboratoryscience",
+          "name_ko": "임상병리학",
+          "name_en": "Clinical Laboratory Science"
+        },
+        {
+          "key": "yonsei_composition",
+          "name_ko": "작곡과",
+          "name_en": "Composition"
+        },
+        {
+          "key": "yonsei_occupationaltherapy",
+          "name_ko": "작업치료학",
+          "name_en": "Occupational Therapy"
+        },
+        {
+          "key": "yonsei_rehabilitationtherapy",
+          "name_ko": "재활치료학",
+          "name_en": "Rehabilitation Therapy"
+        },
+        {
+          "key": "yonsei_electricalelectronicengineering",
+          "name_ko": "전기전자공학",
+          "name_en": "Electrical & Electronic Engineering"
+        },
+        {
+          "key": "yonsei_quantitativeriskmanagement",
+          "name_ko": "정량위험관리",
+          "name_en": "Quantitative Risk Management"
+        },
+        {
+          "key": "yonsei_informationinteractiondesign",
+          "name_ko": "정보·인터랙션디자인",
+          "name_en": "Information & Interaction Design"
+        },
+        {
+          "key": "yonsei_informationscience",
+          "name_ko": "정보학",
+          "name_en": "Information Science"
+        },
+        {
+          "key": "yonsei_justicecivilleadership",
+          "name_ko": "정의와시민리더십",
+          "name_en": "Justice & Civil Leadership"
+        },
+        {
+          "key": "yonsei_politicalscienceintlrelations",
+          "name_ko": "정치외교학",
+          "name_en": "Political Science & Int’l Relations"
+        },
+        {
+          "key": "yonsei_pharmaceuticalindustry",
+          "name_ko": "제약산업학",
+          "name_en": "Pharmaceutical Industry"
+        },
+        {
+          "key": "yonsei_pharmaceuticalmedicalregulatoryscience",
+          "name_ko": "제약의료규제과학",
+          "name_en": "Pharmaceutical & Medical Regulatory Science"
+        },
+        {
+          "key": "yonsei_chineselanguageliterature",
+          "name_ko": "중어중문학",
+          "name_en": "Chinese Language & Literature"
+        },
+        {
+          "key": "yonsei_earthsystemscience",
+          "name_ko": "지구시스템과학",
+          "name_en": "Earth System Science"
+        },
+        {
+          "key": "yonsei_intelligenceconvergence",
+          "name_ko": "지능융합",
+          "name_en": "Intelligence Convergence"
+        },
+        {
+          "key": "yonsei_intelligentdataoptimization",
+          "name_ko": "지능형데이터·최적화학",
+          "name_en": "Intelligent Data & Optimization"
+        },
+        {
+          "key": "yonsei_intelligentdisplayengineering",
+          "name_ko": "지능형디스플레이공학",
+          "name_en": "Intelligent Display Engineering"
+        },
+        {
+          "key": "yonsei_intelligentsemiconductorengineering",
+          "name_ko": "지능형반도체전공",
+          "name_en": "Intelligent Semiconductor Engineering"
+        },
+        {
+          "key": "yonsei_sustainabledevelopmentcooperation",
+          "name_ko": "지속가능개발협력",
+          "name_en": "Sustainable Development & Cooperation"
+        },
+        {
+          "key": "yonsei_areastudies",
+          "name_ko": "지역학",
+          "name_en": "Area Studies"
+        },
+        {
+          "key": "yonsei_creativetechnologymanagement",
+          "name_ko": "창의기술경영",
+          "name_en": "Creative Technology Management"
+        },
+        {
+          "key": "yonsei_astronomyspacescience",
+          "name_ko": "천문우주학",
+          "name_en": "Astronomy & Space Science"
+        },
+        {
+          "key": "yonsei_philosophy",
+          "name_ko": "철학",
+          "name_en": "Philosophy"
+        },
+        {
+          "key": "yonsei_physicaleducation",
+          "name_ko": "체육교육학",
+          "name_en": "Physical Education"
+        },
+        {
+          "key": "yonsei_dentalhygiene",
+          "name_ko": "치위생학",
+          "name_en": "Dental Hygiene"
+        },
+        {
+          "key": "yonsei_dentistry",
+          "name_ko": "치의학",
+          "name_en": "Dentistry"
+        },
+        {
+          "key": "yonsei_communication",
+          "name_ko": "커뮤니케이션학",
+          "name_en": "Communication"
+        },
+        {
+          "key": "yonsei_computerscience",
+          "name_ko": "컴퓨터과학과",
+          "name_en": "Computer Science"
+        },
+        {
+          "key": "yonsei_department_of_civilenvironmentalengineering",
+          "name_ko": "토목환경공학",
+          "name_en": "Civil & Environmental Engineering"
+        },
+        {
+          "key": "yonsei_statisticaldatascience",
+          "name_ko": "통계데이터사이언스학",
+          "name_en": "Statistical Data Science"
+        },
+        {
+          "key": "yonsei_unificationstudies",
+          "name_ko": "통일학",
+          "name_en": "Unification Studies"
+        },
+        {
+          "key": "yonsei_integrateddesign",
+          "name_ko": "통합디자인학",
+          "name_en": "Integrated Design"
+        },
+        {
+          "key": "yonsei_packaginglogistics",
+          "name_ko": "패키징및물류학",
+          "name_en": "Packaging & Logistics"
+        },
+        {
+          "key": "yonsei_piano",
+          "name_ko": "피아노과",
+          "name_en": "Piano"
+        },
+        {
+          "key": "yonsei_koreanculturebusiness",
+          "name_ko": "한국문화·경영",
+          "name_en": "Korean Culture & Business"
+        },
+        {
+          "key": "yonsei_koreanlanguagecultureeducation",
+          "name_ko": "한국언어문화교육",
+          "name_en": "Korean Language & Culture Education"
+        },
+        {
+          "key": "yonsei_koreanstudies",
+          "name_ko": "한국학",
+          "name_en": "Korean Studies"
+        },
+        {
+          "key": "yonsei_publicadministration",
+          "name_ko": "행정학",
+          "name_en": "Public Administration"
+        },
+        {
+          "key": "yonsei_innovationscienceengineering",
+          "name_ko": "혁신과학공학",
+          "name_en": "Innovation Science & Engineering"
+        },
+        {
+          "key": "yonsei_innovationstudies",
+          "name_ko": "혁신학",
+          "name_en": "Innovation Studies"
+        },
+        {
+          "key": "yonsei_chemicalbiomolecularengineering",
+          "name_ko": "화공생명공학",
+          "name_en": "Chemical & Biomolecular Engineering"
+        },
+        {
+          "key": "yonsei_chemistry",
+          "name_ko": "화학",
+          "name_en": "Chemistry"
+        },
+        {
+          "key": "yonsei_chemistrymedicinalchemistry",
+          "name_ko": "화학및의화학",
+          "name_en": "Chemistry & Medicinal Chemistry"
+        },
+        {
+          "key": "yonsei_environmentalenergyengineering",
+          "name_ko": "환경에너지공학",
+          "name_en": "Environmental Energy Engineering"
+        }
+      ]
+    },
+    {
+      "key": "korea",
+      "name_ko": "고려대학교",
+      "name_en": "Korea University",
+      "domains" : ["korea.ac.kr"],
+      "majors": [
+        {
+          "key": "korea_businessadministration",
+          "name_ko": "경영학과",
+          "name_en": "Business Administration"
+        },
+        {
+          "key": "korea_koreanlanguageliterature",
+          "name_ko": "국어국문학과",
+          "name_en": "Korean Language & Literature"
+        },
+        {
+          "key": "korea_englishlanguageliterature",
+          "name_ko": "영어영문학과",
+          "name_en": "English Language & Literature"
+        },
+        {
+          "key": "korea_germanlanguageliterature",
+          "name_ko": "독어독문학과",
+          "name_en": "German Language & Literature"
+        },
+        {
+          "key": "korea_frenchlanguageliterature",
+          "name_ko": "불어불문학과",
+          "name_en": "French Language & Literature"
+        },
+        {
+          "key": "korea_russianlanguageliterature",
+          "name_ko": "노어노문학과",
+          "name_en": "Russian Language & Literature"
+        },
+        {
+          "key": "korea_chineselanguageliterature",
+          "name_ko": "중어중문학과",
+          "name_en": "Chinese Language & Literature"
+        },
+        {
+          "key": "korea_japaneselanguageliterature",
+          "name_ko": "일어일문학과",
+          "name_en": "Japanese Language & Literature"
+        },
+        {
+          "key": "korea_spanishlanguageliterature",
+          "name_ko": "서어서문학과",
+          "name_en": "Spanish Language & Literature"
+        },
+        {
+          "key": "korea_koreanclassicsinclassicalchinese",
+          "name_ko": "한문학과",
+          "name_en": "Korean Classics (in Classical Chinese)"
+        },
+        {
+          "key": "korea_philosophy",
+          "name_ko": "철학과",
+          "name_en": "Philosophy"
+        },
+        {
+          "key": "korea_koreanhistory",
+          "name_ko": "한국사학과",
+          "name_en": "Korean History"
+        },
+        {
+          "key": "korea_history",
+          "name_ko": "사학과",
+          "name_en": "History"
+        },
+        {
+          "key": "korea_sociology",
+          "name_ko": "사회학과",
+          "name_en": "Sociology"
+        },
+        {
+          "key": "korea_linguistics",
+          "name_ko": "언어학과",
+          "name_en": "Linguistics"
+        },
+        {
+          "key": "korea_politicalscienceinternationalrelations",
+          "name_ko": "정치외교학과",
+          "name_en": "Political Science & International Relations"
+        },
+        {
+          "key": "korea_economics",
+          "name_ko": "경제학과",
+          "name_en": "Economics"
+        },
+        {
+          "key": "korea_statistics",
+          "name_ko": "통계학과",
+          "name_en": "Statistics"
+        },
+        {
+          "key": "korea_publicadministration",
+          "name_ko": "행정학과",
+          "name_en": "Public Administration"
+        },
+        {
+          "key": "korea_mathematics",
+          "name_ko": "수학과",
+          "name_en": "Mathematics"
+        },
+        {
+          "key": "korea_physics",
+          "name_ko": "물리학과",
+          "name_en": "Physics"
+        },
+        {
+          "key": "korea_chemistry",
+          "name_ko": "화학과",
+          "name_en": "Chemistry"
+        },
+        {
+          "key": "korea_earthenvironmentalsciences",
+          "name_ko": "지구환경과학과",
+          "name_en": "Earth & Environmental Sciences"
+        },
+        {
+          "key": "korea_chemicalbiologicalengineering",
+          "name_ko": "화공생명공학과",
+          "name_en": "Chemical & Biological Engineering"
+        },
+        {
+          "key": "korea_materialsscienceengineering",
+          "name_ko": "신소재공학부",
+          "name_en": "Materials Science & Engineering"
+        },
+        {
+          "key": "korea_architecturalsocialenvironmentalengineering",
+          "name_ko": "건축사회환경공학부",
+          "name_en": "Architectural & Social Environmental Engineering"
+        },
+        {
+          "key": "korea_architecture",
+          "name_ko": "건축학과",
+          "name_en": "Architecture"
+        },
+        {
+          "key": "korea_mechanicalengineering",
+          "name_ko": "기계공학부",
+          "name_en": "Mechanical Engineering"
+        },
+        {
+          "key": "korea_industrialmanagementengineering",
+          "name_ko": "산업경영공학부",
+          "name_en": "Industrial & Management Engineering"
+        },
+        {
+          "key": "korea_electricalelectronicengineering",
+          "name_ko": "전기전자공학부",
+          "name_en": "Electrical & Electronic Engineering"
+        },
+        {
+          "key": "korea_convergenceenergyengineering",
+          "name_ko": "융합에너지공학과",
+          "name_en": "Convergence Energy Engineering"
+        },
+        {
+          "key": "korea_semiconductorengineering",
+          "name_ko": "반도체공학과",
+          "name_en": "Semiconductor Engineering"
+        },
+        {
+          "key": "korea_nextgenerationcommunicationsengineering",
+          "name_ko": "차세대통신학과",
+          "name_en": "Next-Generation Communications Engineering"
+        },
+        {
+          "key": "korea_smartmobilitybsmsintegrated",
+          "name_ko": "스마트모빌리티학부",
+          "name_en": "Smart Mobility (BS/MS Integrated)"
+        },
+        {
+          "key": "korea_medicine",
+          "name_ko": "의과대학 (의학과)",
+          "name_en": "Medicine"
+        },
+        {
+          "key": "korea_education",
+          "name_ko": "교육학과",
+          "name_en": "Education"
+        },
+        {
+          "key": "korea_koreanlanguageeducation",
+          "name_ko": "국어교육과",
+          "name_en": "Korean Language Education"
+        },
+        {
+          "key": "korea_englisheducation",
+          "name_ko": "영어교육과",
+          "name_en": "English Education"
+        },
+        {
+          "key": "korea_historyeducation",
+          "name_ko": "역사교육과",
+          "name_en": "History Education"
+        },
+        {
+          "key": "korea_geographyeducation",
+          "name_ko": "지리교육과",
+          "name_en": "Geography Education"
+        },
+        {
+          "key": "korea_homeeconomicseducation",
+          "name_ko": "가정교육과",
+          "name_en": "Home Economics Education"
+        },
+        {
+          "key": "korea_mathematicseducation",
+          "name_ko": "수학교육과",
+          "name_en": "Mathematics Education"
+        },
+        {
+          "key": "korea_physicaleducation",
+          "name_ko": "체육교육과",
+          "name_en": "Physical Education"
+        },
+        {
+          "key": "korea_nursing",
+          "name_ko": "간호학과",
+          "name_en": "Nursing"
+        },
+        {
+          "key": "korea_computerscience",
+          "name_ko": "컴퓨터학과",
+          "name_en": "Computer Science"
+        },
+        {
+          "key": "korea_datascience",
+          "name_ko": "데이터과학과",
+          "name_en": "Data Science"
+        },
+        {
+          "key": "korea_artificialintelligence",
+          "name_ko": "인공지능학과",
+          "name_en": "Artificial Intelligence"
+        },
+        {
+          "key": "korea_cyberdefense",
+          "name_ko": "사이버국방학과",
+          "name_en": "Cyber Defense"
+        },
+        {
+          "key": "korea_smartsecurity",
+          "name_ko": "스마트보안학부",
+          "name_en": "Smart Security"
+        },
+        {
+          "key": "korea_schoolofinterdisciplinarystudies",
+          "name_ko": "자유전공학부",
+          "name_en": "School of Interdisciplinary Studies"
+        },
+        {
+          "key": "korea_internationalstudies",
+          "name_ko": "국제학부",
+          "name_en": "International Studies"
+        },
+        {
+          "key": "korea_globalkoreanstudies",
+          "name_ko": "글로벌한국융합학부",
+          "name_en": "Global Korean Studies"
+        },
+        {
+          "key": "korea_mediacommunication",
+          "name_ko": "미디어학부",
+          "name_en": "Media & Communication"
+        },
+        {
+          "key": "korea_biomedicalengineering",
+          "name_ko": "바이오의공학부",
+          "name_en": "Biomedical Engineering"
+        },
+        {
+          "key": "korea_biosystemsbiomedicalscience",
+          "name_ko": "바이오시스템의과학부",
+          "name_en": "Biosystems & Biomedical Science"
+        },
+        {
+          "key": "korea_healthenvironmentconvergencescience",
+          "name_ko": "보건환경융합과학부",
+          "name_en": "Health & Environment Convergence Science"
+        },
+        {
+          "key": "korea_healthpolicymanagement",
+          "name_ko": "보건정책관리학부",
+          "name_en": "Health Policy & Management"
+        },
+        {
+          "key": "korea_psychology",
+          "name_ko": "심리학부",
+          "name_en": "Psychology"
+        },
+        {
+          "key": "korea_appliedmathematicssciences",
+          "name_ko": "응용수리과학부",
+          "name_en": "Applied Mathematics & Sciences"
+        },
+        {
+          "key": "korea_displaysemiconductorphysics",
+          "name_ko": "디스플레이·반도체물리학부",
+          "name_en": "Display & Semiconductor Physics"
+        },
+        {
+          "key": "korea_advancedmaterialschemistry",
+          "name_ko": "신소재화학과",
+          "name_en": "Advanced Materials & Chemistry"
+        },
+        {
+          "key": "korea_computerconvergencesoftware",
+          "name_ko": "컴퓨터융합소프트웨어학과",
+          "name_en": "Computer Convergence Software"
+        },
+        {
+          "key": "korea_electronicsinformationengineering",
+          "name_ko": "전자및정보공학과",
+          "name_en": "Electronics & Information Engineering"
+        },
+        {
+          "key": "korea_bioinformaticsengineering",
+          "name_ko": "생명정보공학과",
+          "name_en": "Bioinformatics Engineering"
+        },
+        {
+          "key": "korea_foodbiotechnology",
+          "name_ko": "식품생명공학과",
+          "name_en": "Food & Biotechnology"
+        },
+        {
+          "key": "korea_electronicsmechanicalconvergenceeng",
+          "name_ko": "전자·기계융합공학과",
+          "name_en": "Electronics & Mechanical Convergence Eng."
+        },
+        {
+          "key": "korea_environmentalsystemsengineering",
+          "name_ko": "환경시스템공학과",
+          "name_en": "Environmental Systems Engineering"
+        },
+        {
+          "key": "korea_interdisciplinaryengineeringundeclared",
+          "name_ko": "자유공학부",
+          "name_en": "Interdisciplinary Engineering (Undeclared)"
+        },
+        {
+          "key": "korea_futuremobility",
+          "name_ko": "미래모빌리티학과",
+          "name_en": "Future Mobility"
+        },
+        {
+          "key": "korea_intelligentsemiconductorengineering",
+          "name_ko": "지능형반도체공학과",
+          "name_en": "Intelligent Semiconductor Engineering"
+        },
+        {
+          "key": "korea_governmentadministration",
+          "name_ko": "정부행정학부",
+          "name_en": "Government Administration"
+        },
+        {
+          "key": "korea_publicsocietyunificationdiplomacy",
+          "name_ko": "공공사회·통일외교학부",
+          "name_en": "Public Society & Unification Diplomacy"
+        },
+        {
+          "key": "korea_economicsstatistics",
+          "name_ko": "경제통계학부",
+          "name_en": "Economics & Statistics"
+        },
+        {
+          "key": "korea_bigdatascience",
+          "name_ko": "빅데이터사이언스학부",
+          "name_en": "Big Data Science"
+        },
+        {
+          "key": "korea_globalstudies",
+          "name_ko": "글로벌학부",
+          "name_en": "Global Studies"
+        },
+        {
+          "key": "korea_convergencebusinessadministration",
+          "name_ko": "융합경영학부",
+          "name_en": "Convergence Business Administration"
+        },
+        {
+          "key": "korea_standardsknowledge",
+          "name_ko": "표준·지식학과",
+          "name_en": "Standards & Knowledge"
+        },
+        {
+          "key": "korea_internationalsports",
+          "name_ko": "국제스포츠학부",
+          "name_en": "International Sports"
+        },
+        {
+          "key": "korea_culturalheritageconvergence",
+          "name_ko": "문화유산융합학부",
+          "name_en": "Cultural Heritage Convergence"
+        },
+        {
+          "key": "korea_culturalcreativity",
+          "name_ko": "문화창의학부",
+          "name_en": "Cultural Creativity"
+        },
+        {
+          "key": "korea_pharmacy",
+          "name_ko": "약학과",
+          "name_en": "Pharmacy"
+        },
+        {
+          "key": "korea_law",
+          "name_ko": "법학과",
+          "name_en": "Law"
+        },
+        {
+          "key": "korea_lawjd",
+          "name_ko": "법학전문대학원",
+          "name_en": "Law (JD)"
+        },
+        {
+          "key": "korea_businessadministrationmba",
+          "name_ko": "경영전문대학원",
+          "name_en": "Business Administration (MBA)"
+        },
+        {
+          "key": "korea_managementoftechnologymot",
+          "name_ko": "기술경영전문대학원",
+          "name_en": "Management of Technology (MOT)"
+        },
+        {
+          "key": "korea_kukistconvergingsciencetech",
+          "name_ko": "KU-KIST융합대학원",
+          "name_en": "KU-KIST Converging Science & Tech."
+        },
+        {
+          "key": "korea_publicadministrationmpa",
+          "name_ko": "행정전문대학원",
+          "name_en": "Public Administration (MPA)"
+        },
+        {
+          "key": "korea_graduate_internationalstudies",
+          "name_ko": "국제대학원",
+          "name_en": "International Studies"
+        },
+        {
+          "key": "korea_informationsecurity",
+          "name_ko": "정보보호대학원",
+          "name_en": "Information Security"
+        },
+        {
+          "key": "korea_energyenvironmentgreenschool",
+          "name_ko": "에너지환경대학원(그린스쿨)",
+          "name_en": "Energy & Environment (Green School)"
+        },
+        {
+          "key": "korea_educationvariousspecializations",
+          "name_ko": "교육대학원",
+          "name_en": "Education (Various Specializations)"
+        },
+        {
+          "key": "korea_lifeenvironmentalsciences",
+          "name_ko": "생명환경과학대학원",
+          "name_en": "Life & Environmental Sciences"
+        },
+        {
+          "key": "korea_policystudies",
+          "name_ko": "정책대학원",
+          "name_en": "Policy Studies"
+        },
+        {
+          "key": "korea_engineeringprofessional",
+          "name_ko": "공학대학원",
+          "name_en": "Engineering (Professional)"
+        },
+        {
+          "key": "korea_graduate_mediacommunication",
+          "name_ko": "미디어대학원",
+          "name_en": "Media & Communication"
+        },
+        {
+          "key": "korea_laborstudies",
+          "name_ko": "노동대학원",
+          "name_en": "Labor Studies"
+        },
+        {
+          "key": "korea_legalaffairs",
+          "name_ko": "법무대학원",
+          "name_en": "Legal Affairs"
+        },
+        {
+          "key": "korea_softwareaiconvergence",
+          "name_ko": "SW·AI융합대학원",
+          "name_en": "Software & AI Convergence"
+        },
+        {
+          "key": "korea_publichealth",
+          "name_ko": "보건대학원",
+          "name_en": "Public Health"
+        },
+        {
+          "key": "korea_clinicalnursing",
+          "name_ko": "임상간호대학원",
+          "name_en": "Clinical Nursing"
+        },
+        {
+          "key": "korea_clinicaldentistry",
+          "name_ko": "임상치의학대학원",
+          "name_en": "Clinical Dentistry"
+        },
+        {
+          "key": "korea_entrepreneurshipmanagement",
+          "name_ko": "창업경영대학원",
+          "name_en": "Entrepreneurship & Management"
+        },
+        {
+          "key": "korea_culturesports",
+          "name_ko": "문화스포츠대학원",
+          "name_en": "Culture & Sports"
+        },
+        {
+          "key": "korea_convergencescience",
+          "name_ko": "융합과학대학원",
+          "name_en": "Convergence Science"
+        },
+        {
+          "key": "korea_convergentpsychology",
+          "name_ko": "심리융합과학대학원",
+          "name_en": "Convergent Psychology"
+        },
+        {
+          "key": "korea_convergentdatascience",
+          "name_ko": "융합데이터과학대학원",
+          "name_en": "Convergent Data Science"
+        },
+        {
+          "key": "korea_personaldataprotection",
+          "name_ko": "개인정보보호대학원",
+          "name_en": "Personal Data Protection"
+        }
+      ]
+    },
+    {
+      "key": "skku",
+      "name_ko": "성균관대학교",
+      "name_en": "Sungkyunkwan University",
+      "domains" : ["skku.edu", "skku.ac.kr"],
+      "majors": [
+        {
+          "key": "skku_aisystemsengineering",
+          "name_ko": "AI시스템공학과",
+          "name_en": "AI Systems Engineering"
+        },
+        {
+          "key": "skku_digitalmediacommunicationengineering",
+          "name_ko": "DMC공학과",
+          "name_en": "Digital Media Communication Engineering"
+        },
+        {
+          "key": "skku_civilarchitecturalengineeringandlandscapearchitecture",
+          "name_ko": "건설환경공학부",
+          "name_en": "Civil, Architectural Engineering and Landscape Architecture"
+        },
+        {
+          "key": "skku_civilandenvironmentalsystemsengineering",
+          "name_ko": "건설환경시스템공학과",
+          "name_en": "Civil and Environmental Systems Engineering"
+        },
+        {
+          "key": "skku_architecture",
+          "name_ko": "건축학과",
+          "name_en": "Architecture"
+        },
+        {
+          "key": "skku_architecturebarch",
+          "name_ko": "건축학과(건축학계열)",
+          "name_en": "Architecture (B.Arch)"
+        },
+        {
+          "key": "skku_gamedesign",
+          "name_ko": "게임디자인학과",
+          "name_en": "Game Design"
+        },
+        {
+          "key": "skku_businessadministrationemba",
+          "name_ko": "경영학과 (EMBA)",
+          "name_en": "Business Administration (EMBA)"
+        },
+        {
+          "key": "skku_businessadministrationfintechmba",
+          "name_ko": "경영학과 (Fintech MBA)",
+          "name_en": "Business Administration (Fintech MBA)"
+        },
+        {
+          "key": "skku_businessadministrationgsbmba",
+          "name_ko": "경영학과 (GSB MBA)",
+          "name_en": "Business Administration (GSB MBA)"
+        },
+        {
+          "key": "skku_businessadministration",
+          "name_ko": "경영학과",
+          "name_en": "Business Administration"
+        },
+        {
+          "key": "skku_economics",
+          "name_ko": "경제학과",
+          "name_en": "Economics"
+        },
+        {
+          "key": "skku_polymerengineering",
+          "name_ko": "고분자공학과",
+          "name_en": "Polymer Engineering"
+        },
+        {
+          "key": "skku_globalbusinessadministration",
+          "name_ko": "글로벌경영학과",
+          "name_en": "Global Business Administration"
+        },
+        {
+          "key": "skku_globaleconomics",
+          "name_ko": "글로벌경제학과",
+          "name_en": "Global Economics"
+        },
+        {
+          "key": "skku_biomedicalengineering",
+          "name_ko": "글로벌바이오메디컬공학과",
+          "name_en": "Biomedical Engineering"
+        },
+        {
+          "key": "skku_schoolofglobalconvergence",
+          "name_ko": "글로벌융합학부",
+          "name_en": "School of Global Convergence"
+        },
+        {
+          "key": "skku_schoolofgloballeader",
+          "name_ko": "글로벌리더학부",
+          "name_en": "School of Global Leader"
+        },
+        {
+          "key": "skku_strategicstudies",
+          "name_ko": "국가전략학과",
+          "name_en": "Strategic Studies"
+        },
+        {
+          "key": "skku_koreanlanguageandliterature",
+          "name_ko": "국어국문학과",
+          "name_en": "Korean Language and Literature"
+        },
+        {
+          "key": "skku_koreanlanguageeducation",
+          "name_ko": "국어교육",
+          "name_en": "Korean Language Education"
+        },
+        {
+          "key": "skku_nanoscienceandtechnology",
+          "name_ko": "나노과학기술학과",
+          "name_en": "Nanoscience and Technology"
+        },
+        {
+          "key": "skku_nanoengineering",
+          "name_ko": "나노공학과",
+          "name_en": "Nano Engineering"
+        },
+        {
+          "key": "skku_datascienceconvergence",
+          "name_ko": "데이터사이언스융합학과",
+          "name_en": "Data Science Convergence"
+        },
+        {
+          "key": "skku_germanlanguageandliterature",
+          "name_ko": "독어독문학과",
+          "name_en": "German Language and Literature"
+        },
+        {
+          "key": "skku_displayconvergenceengineering",
+          "name_ko": "디스플레이융합공학과",
+          "name_en": "Display Convergence Engineering"
+        },
+        {
+          "key": "skku_design",
+          "name_ko": "디자인학과",
+          "name_en": "Design"
+        },
+        {
+          "key": "skku_russianlanguageandliterature",
+          "name_ko": "러시아어문학과",
+          "name_en": "Russian Language and Literature"
+        },
+        {
+          "key": "skku_metabiohealthsciences",
+          "name_ko": "메타바이오헬스학과",
+          "name_en": "Meta Bio Health Sciences"
+        },
+        {
+          "key": "skku_dance",
+          "name_ko": "무용학과",
+          "name_en": "Dance"
+        },
+        {
+          "key": "skku_trade",
+          "name_ko": "무역학과",
+          "name_en": "Trade"
+        },
+        {
+          "key": "skku_cultureconvergence",
+          "name_ko": "문화융합학과",
+          "name_en": "Culture Convergence"
+        },
+        {
+          "key": "skku_libraryandinformationscience",
+          "name_ko": "문헌정보학과",
+          "name_en": "Library and Information Science"
+        },
+        {
+          "key": "skku_futureenergyengineering",
+          "name_ko": "미래에너지공학과",
+          "name_en": "Future Energy Engineering"
+        },
+        {
+          "key": "skku_mediaandcommunication",
+          "name_ko": "미디어커뮤니케이션학과",
+          "name_en": "Media and Communication"
+        },
+        {
+          "key": "skku_finearts",
+          "name_ko": "미술학과",
+          "name_en": "Fine Arts"
+        },
+        {
+          "key": "skku_biomechatronicengineering",
+          "name_ko": "바이오메카트로닉스학과",
+          "name_en": "Bio-Mechatronic Engineering"
+        },
+        {
+          "key": "skku_biohealthregulatoryscience",
+          "name_ko": "바이오헬스규제과학과",
+          "name_en": "Biohealth Regulatory Science"
+        },
+        {
+          "key": "skku_translationstudies",
+          "name_ko": "번역학과",
+          "name_en": "Translation Studies"
+        },
+        {
+          "key": "skku_industrialengineering",
+          "name_ko": "산업공학과",
+          "name_en": "Industrial Engineering"
+        },
+        {
+          "key": "skku_socialwelfare",
+          "name_ko": "사회복지학과",
+          "name_en": "Social Welfare"
+        },
+        {
+          "key": "skku_sociology",
+          "name_ko": "사회학과",
+          "name_en": "Sociology"
+        },
+        {
+          "key": "skku_history",
+          "name_ko": "사학과",
+          "name_en": "History"
+        },
+        {
+          "key": "skku_counselingeducation",
+          "name_ko": "상담교육",
+          "name_en": "Counseling Education"
+        },
+        {
+          "key": "skku_biologicalsciences",
+          "name_ko": "생명과학과",
+          "name_en": "Biological Sciences"
+        },
+        {
+          "key": "skku_biophysics",
+          "name_ko": "생명물리학과",
+          "name_en": "Biophysics"
+        },
+        {
+          "key": "skku_software",
+          "name_ko": "소프트웨어학과",
+          "name_en": "Software"
+        },
+        {
+          "key": "skku_consumerscience",
+          "name_ko": "소비자학과",
+          "name_en": "Consumer Science"
+        },
+        {
+          "key": "skku_waterresources",
+          "name_ko": "수자원학과",
+          "name_en": "Water Resources"
+        },
+        {
+          "key": "skku_mathematics",
+          "name_ko": "수학과",
+          "name_en": "Mathematics"
+        },
+        {
+          "key": "skku_department_of_mathematicseducation",
+          "name_ko": "수학교육과",
+          "name_en": "Mathematics Education"
+        },
+        {
+          "key": "skku_mathematicseducation",
+          "name_ko": "수학교육",
+          "name_en": "Mathematics Education"
+        },
+        {
+          "key": "skku_smartpowerengineering",
+          "name_ko": "스마트발전공학과",
+          "name_en": "Smart Power Engineering"
+        },
+        {
+          "key": "skku_smartfactoryconvergence",
+          "name_ko": "스마트팩토리융합학과",
+          "name_en": "Smart Factory Convergence"
+        },
+        {
+          "key": "skku_systemsmanagementengineering",
+          "name_ko": "시스템경영공학과",
+          "name_en": "Systems Management Engineering"
+        },
+        {
+          "key": "skku_department_of_materialsscienceandengineering",
+          "name_ko": "신소재공학과",
+          "name_en": "Materials Science and Engineering"
+        },
+        {
+          "key": "skku_materialsscienceandengineering",
+          "name_ko": "신소재공학부",
+          "name_en": "Materials Science and Engineering"
+        },
+        {
+          "key": "skku_psychology",
+          "name_ko": "심리학과",
+          "name_en": "Psychology"
+        },
+        {
+          "key": "skku_quantuminformationengineering",
+          "name_ko": "양자정보공학과",
+          "name_en": "Quantum Information Engineering"
+        },
+        {
+          "key": "skku_englishengineering",
+          "name_ko": "언어·AI대학원 (영어공학과)",
+          "name_en": "English Engineering"
+        },
+        {
+          "key": "skku_graduate_translationstudies",
+          "name_ko": "언어·AI대학원 (번역학과)",
+          "name_en": "Translation Studies"
+        },
+        {
+          "key": "skku_englishlanguageandliterature",
+          "name_ko": "영어영문학과",
+          "name_en": "English Language and Literature"
+        },
+        {
+          "key": "skku_englisheducation",
+          "name_ko": "영어교육",
+          "name_en": "English Education"
+        },
+        {
+          "key": "skku_energyscience",
+          "name_ko": "에너지과학과",
+          "name_en": "Energy Science"
+        },
+        {
+          "key": "skku_department_of_energy",
+          "name_ko": "에너지학과",
+          "name_en": "Department of Energy"
+        },
+        {
+          "key": "skku_artstudiesinterdisciplinary",
+          "name_ko": "예술학협동과정",
+          "name_en": "Art Studies (Interdisciplinary)"
+        },
+        {
+          "key": "skku_earlychildhoodeducationcare",
+          "name_ko": "유아교육·보육",
+          "name_en": "Early Childhood Education & Care"
+        },
+        {
+          "key": "skku_department_of_confucianstudiesandeasternphilosophy",
+          "name_ko": "유학동양한국철학과",
+          "name_en": "Confucian Studies and Eastern Philosophy"
+        },
+        {
+          "key": "skku_confucianstudiesandeasternphilosophy",
+          "name_ko": "유학ㆍ동양학과",
+          "name_en": "Confucian Studies and Eastern Philosophy"
+        },
+        {
+          "key": "skku_eastasianphilosophyandculture",
+          "name_ko": "유학대학원 (동아시아사상·문화학과)",
+          "name_en": "East Asian Philosophy and Culture"
+        },
+        {
+          "key": "skku_integrativebiotechnology",
+          "name_ko": "융합생명공학과",
+          "name_en": "Integrative Biotechnology"
+        },
+        {
+          "key": "skku_informationandcommunication",
+          "name_ko": "정보통신학과",
+          "name_en": "Information and Communication"
+        },
+        {
+          "key": "skku_graduate_informationandcommunication",
+          "name_ko": "정보통신대학원 (정보통신학과)",
+          "name_en": "Information and Communication"
+        },
+        {
+          "key": "skku_politicalscienceanddiplomacy",
+          "name_ko": "정치외교학과",
+          "name_en": "Political Science and Diplomacy"
+        },
+        {
+          "key": "skku_pharmaceuticalindustry",
+          "name_ko": "제약산업학과",
+          "name_en": "Pharmaceutical Industry"
+        },
+        {
+          "key": "skku_chinesebusiness",
+          "name_ko": "중국경영학과",
+          "name_en": "Chinese Business"
+        },
+        {
+          "key": "skku_chineselanguageeducation",
+          "name_ko": "중국어교육",
+          "name_en": "Chinese Language Education"
+        },
+        {
+          "key": "skku_chineselanguageandliterature",
+          "name_ko": "중국어문학과",
+          "name_en": "Chinese Language and Literature"
+        },
+        {
+          "key": "skku_philosophy",
+          "name_ko": "철학과",
+          "name_en": "Philosophy"
+        },
+        {
+          "key": "skku_advanceddisplayengineering",
+          "name_ko": "첨단디스플레이공학과",
+          "name_en": "Advanced Display Engineering"
+        },
+        {
+          "key": "skku_statistics",
+          "name_ko": "통계학과",
+          "name_en": "Statistics"
+        },
+        {
+          "key": "skku_hightechsolutions",
+          "name_ko": "하이테크솔루션학과",
+          "name_en": "High-Tech Solutions"
+        },
+        {
+          "key": "skku_department_of_koreanlanguageeducation",
+          "name_ko": "한국어교육학과",
+          "name_en": "Korean Language Education"
+        },
+        {
+          "key": "skku_chinesecharactereducation",
+          "name_ko": "한문교육과",
+          "name_en": "Chinese Character Education"
+        },
+        {
+          "key": "skku_publicadministration",
+          "name_ko": "행정학과",
+          "name_en": "Public Administration"
+        },
+        {
+          "key": "skku_department_of_chemicalengineering",
+          "name_ko": "화학공학과",
+          "name_en": "Chemical Engineering"
+        },
+        {
+          "key": "skku_chemicalengineering",
+          "name_ko": "화학공학부",
+          "name_en": "Chemical Engineering"
+        },
+        {
+          "key": "skku_chemistry",
+          "name_ko": "화학과",
+          "name_en": "Chemistry"
+        },
+        {
+          "key": "skku_department_of_mechanicalengineering",
+          "name_ko": "기계공학과",
+          "name_en": "Mechanical Engineering"
+        },
+        {
+          "key": "skku_mechanicalengineering",
+          "name_ko": "기계공학부",
+          "name_en": "Mechanical Engineering"
+        },
+        {
+          "key": "skku_electricalandelectronicengineering",
+          "name_ko": "전자전기공학부",
+          "name_en": "Electrical and Electronic Engineering"
+        },
+        {
+          "key": "skku_electronicelectricalandcomputerengineering",
+          "name_ko": "전자전기컴퓨터공학과",
+          "name_en": "Electronic, Electrical and Computer Engineering"
+        },
+        {
+          "key": "skku_artificialintelligenceconvergence",
+          "name_ko": "인공지능융합학과",
+          "name_en": "Artificial Intelligence Convergence"
+        },
+        {
+          "key": "skku_artificialintelligence",
+          "name_ko": "인공지능학과",
+          "name_en": "Artificial Intelligence"
+        },
+        {
+          "key": "skku_humanresourcedevelopment",
+          "name_ko": "인재개발학과",
+          "name_en": "Human Resource Development"
+        },
+        {
+          "key": "skku_appliedaiconvergence",
+          "name_ko": "응용AI융합학부",
+          "name_en": "Applied AI Convergence"
+        },
+        {
+          "key": "skku_fashiondesign",
+          "name_ko": "의상학과",
+          "name_en": "Fashion Design"
+        },
+        {
+          "key": "skku_medicine",
+          "name_ko": "의학과",
+          "name_en": "Medicine"
+        },
+        {
+          "key": "skku_clinicalnursing",
+          "name_ko": "임상간호학과",
+          "name_en": "Clinical Nursing"
+        },
+        {
+          "key": "skku_clinicalnursingadministration",
+          "name_ko": "임상간호행정학과",
+          "name_en": "Clinical Nursing Administration"
+        },
+        {
+          "key": "skku_intelligentsoftware",
+          "name_ko": "지능형소프트웨어학과",
+          "name_en": "Intelligent Software"
+        },
+        {
+          "key": "skku_intelligentrobotics",
+          "name_ko": "지능형로봇학과",
+          "name_en": "Intelligent Robotics"
+        },
+        {
+          "key": "skku_computereducation",
+          "name_ko": "컴퓨터교육과",
+          "name_en": "Computer Education"
+        },
+        {
+          "key": "skku_department_of_computereducation",
+          "name_ko": "컴퓨터교육학과",
+          "name_en": "Computer Education"
+        },
+        {
+          "key": "skku_quantitativeappliedeconomics",
+          "name_ko": "퀀트응용경제학과",
+          "name_en": "Quantitative Applied Economics"
+        },
+        {
+          "key": "skku_frenchlanguageandliterature",
+          "name_ko": "프랑스어문학과",
+          "name_en": "French Language and Literature"
+        },
+        {
+          "key": "skku_koreanliteratureinclassicalchinese",
+          "name_ko": "한문학과",
+          "name_en": "Korean Literature in Classical Chinese"
+        }
+      ]
+    },
+    {
+      "key": "unist",
+      "name_ko": "UNIST",
+      "name_en": "UNIST",
+      "domains" : ["unist.ac.kr"],
+      "majors": [
+        {
+          "key": "unist_mechanicalengineering",
+          "name_ko": "기계공학과",
+          "name_en": "Mechanical Engineering"
+        },
+        {
+          "key": "unist_nuclearengineering",
+          "name_ko": "원자력공학과",
+          "name_en": "Nuclear Engineering"
+        },
+        {
+          "key": "unist_urbanandenvironmentalengineering",
+          "name_ko": "도시환경공학과",
+          "name_en": "Urban and Environmental Engineering"
+        },
+        {
+          "key": "unist_materialsscienceandengineering",
+          "name_ko": "신소재공학과",
+          "name_en": "Materials Science and Engineering"
+        },
+        {
+          "key": "unist_energyandchemicalengineering",
+          "name_ko": "에너지화학공학과",
+          "name_en": "Energy and Chemical Engineering"
+        },
+        {
+          "key": "unist_semiconductorengineering",
+          "name_ko": "반도체공학과",
+          "name_en": "Semiconductor Engineering"
+        },
+        {
+          "key": "unist_electricalengineering",
+          "name_ko": "전기전자공학과",
+          "name_en": "Electrical Engineering"
+        },
+        {
+          "key": "unist_computerscienceandengineering",
+          "name_ko": "컴퓨터공학과",
+          "name_en": "Computer Science and Engineering"
+        },
+        {
+          "key": "unist_industrialengineering",
+          "name_ko": "산업공학과",
+          "name_en": "Industrial Engineering"
+        },
+        {
+          "key": "unist_design",
+          "name_ko": "디자인학과",
+          "name_en": "Design"
+        },
+        {
+          "key": "unist_biomedicalengineering",
+          "name_ko": "바이오메디컬공학과",
+          "name_en": "Biomedical Engineering"
+        },
+        {
+          "key": "unist_biologicalsciences",
+          "name_ko": "생명과학과",
+          "name_en": "Biological Sciences"
+        },
+        {
+          "key": "unist_physics",
+          "name_ko": "물리학과",
+          "name_en": "Physics"
+        },
+        {
+          "key": "unist_chemistry",
+          "name_ko": "화학과",
+          "name_en": "Chemistry"
+        },
+        {
+          "key": "unist_mathematicalsciences",
+          "name_ko": "수리과학과",
+          "name_en": "Mathematical Sciences"
+        },
+        {
+          "key": "unist_businessadministration",
+          "name_ko": "경영과학부",
+          "name_en": "Business Administration"
+        },
+        {
+          "key": "unist_semiconductorsmaterialsanddevicesengineering",
+          "name_ko": "반도체 소재·부품",
+          "name_en": "Semiconductors Materials and Devices Engineering"
+        },
+        {
+          "key": "unist_carbonneutrality",
+          "name_ko": "탄소중립",
+          "name_en": "Carbon Neutrality"
+        },
+        {
+          "key": "unist_artificialintelligence",
+          "name_ko": "인공지능",
+          "name_en": "Artificial Intelligence"
+        },
+        {
+          "key": "unist_healthscienceandtechnology",
+          "name_ko": "의과학",
+          "name_en": "Health Science and Technology"
+        },
+        {
+          "key": "unist_technologymanagement",
+          "name_ko": "기술경영학",
+          "name_en": "Technology Management"
+        },
+        {
+          "key": "unist_renewableenergytechnologymanagement",
+          "name_ko": "신재생에너지 기술경영학",
+          "name_en": "Renewable Energy Technology Management"
+        },
+        {
+          "key": "unist_businessanalytics",
+          "name_ko": "비즈니스분석",
+          "name_en": "Business Analytics"
+        },
+        {
+          "key": "unist_entrepreneurshipinnovation",
+          "name_ko": "창업융합",
+          "name_en": "Entrepreneurship & Innovation"
+        },
+        {
+          "key": "unist_industrialai",
+          "name_ko": "산업인공지능",
+          "name_en": "Industrial AI"
+        }
+      ]
+    },
+    {
+      "key": "dgist",
+      "name_ko": "DGIST",
+      "name_en": "DGIST",
+      "domains" : ["dgist.ac.kr"],
+      "majors": [
+        {
+          "key": "dgist_physics",
+          "name_ko": "물리학 ",
+          "name_en": "Physics"
+        },
+        {
+          "key": "dgist_chemistry",
+          "name_ko": "화학 ",
+          "name_en": "Chemistry"
+        },
+        {
+          "key": "dgist_biologicalsciences",
+          "name_ko": "생명과학 ",
+          "name_en": "Biological Sciences"
+        },
+        {
+          "key": "dgist_mechanicalengineering",
+          "name_ko": "기계공학 ",
+          "name_en": "Mechanical Engineering"
+        },
+        {
+          "key": "dgist_electricalengineering",
+          "name_ko": "전자공학 ",
+          "name_en": "Electrical Engineering"
+        },
+        {
+          "key": "dgist_chemicalengineering",
+          "name_ko": "화학공학 ",
+          "name_en": "Chemical Engineering"
+        },
+        {
+          "key": "dgist_computerengineering",
+          "name_ko": "컴퓨터공학 ",
+          "name_en": "Computer Engineering"
+        },
+        {
+          "key": "dgist_materialsengineering",
+          "name_ko": "재료공학 ",
+          "name_en": "Materials Engineering"
+        },
+        {
+          "key": "dgist_semiconductorengineering",
+          "name_ko": "반도체공학 ",
+          "name_en": "Semiconductor Engineering "
+        },
+        {
+          "key": "dgist_physicschemistry",
+          "name_ko": "화학물리학과 ",
+          "name_en": "Physics & Chemistry "
+        },
+        {
+          "key": "dgist_electricalengineeringcomputerscience",
+          "name_ko": "전기전자컴퓨터공학과 ",
+          "name_en": "Electrical Engineering & Computer Science "
+        },
+        {
+          "key": "dgist_roboticsmechatronicsengineering",
+          "name_ko": "로봇및기계전자공학과 ",
+          "name_en": "Robotics & Mechatronics Engineering "
+        },
+        {
+          "key": "dgist_energyscienceengineering",
+          "name_ko": "에너지공학과 ",
+          "name_en": "Energy Science & Engineering "
+        },
+        {
+          "key": "dgist_brainsciences",
+          "name_ko": "뇌과학과 ",
+          "name_en": "Brain Sciences "
+        },
+        {
+          "key": "dgist_newbiology",
+          "name_ko": "뉴바이올로지학과 ",
+          "name_en": "New Biology "
+        },
+        {
+          "key": "dgist_interdisciplinarystudies",
+          "name_ko": "학제학과 ",
+          "name_en": "Interdisciplinary Studies "
+        },
+        {
+          "key": "dgist_advancedtechnology",
+          "name_ko": "첨단기술공학과 ",
+          "name_en": "Advanced Technology "
+        }
+      ]
+    },
+    {
+      "key": "gist",
+      "name_ko": "GIST",
+      "name_en": "GIST",
+      "domains" : ["gist.ac.kr"],
+      "majors": [
+        {
+          "key": "gist_electricalengineeringandcomputerscience",
+          "name_ko": "전기전자컴퓨터공학과",
+          "name_en": "Electrical Engineering and Computer Science "
+        },
+        {
+          "key": "gist_aiconvergence",
+          "name_ko": "AI융합학과",
+          "name_en": "AI Convergence "
+        },
+        {
+          "key": "gist_semiconductorengineering",
+          "name_ko": "반도체공학과",
+          "name_en": "Semiconductor Engineering "
+        },
+        {
+          "key": "gist_graduateschoolofaipolicyandstrategy",
+          "name_ko": "AI정책전략대학원",
+          "name_en": "Graduate School of AI Policy and Strategy "
+        },
+        {
+          "key": "gist_physicsandphotonscience",
+          "name_ko": "물리·광과학과",
+          "name_en": "Physics and Photon Science "
+        },
+        {
+          "key": "gist_chemistry",
+          "name_ko": "화학과",
+          "name_en": "Chemistry "
+        },
+        {
+          "key": "gist_mathematicalsciences",
+          "name_ko": "수리과학과",
+          "name_en": "Mathematical Sciences "
+        },
+        {
+          "key": "gist_materialsscienceandengineering",
+          "name_ko": "신소재공학과",
+          "name_en": "Materials Science and Engineering "
+        },
+        {
+          "key": "gist_mechanicalandroboticsengineering",
+          "name_ko": "기계로봇공학과",
+          "name_en": "Mechanical and Robotics Engineering "
+        },
+        {
+          "key": "gist_environmentandenergyengineering",
+          "name_ko": "환경·에너지공학과",
+          "name_en": "Environment and Energy Engineering "
+        },
+        {
+          "key": "gist_lifesciences",
+          "name_ko": "생명과학과",
+          "name_en": "Life Sciences "
+        },
+        {
+          "key": "gist_biomedicalscienceandengineering",
+          "name_ko": "의생명공학과",
+          "name_en": "Biomedical Science and Engineering "
+        },
+        {
+          "key": "gist_graduateschoolofenergyconvergence",
+          "name_ko": "에너지융합대학원",
+          "name_en": "Graduate School of Energy Convergence "
+        }
+      ]
+    },
+    {
+      "key": "sookmyung",
+      "name_ko": "숙명여자대학교",
+      "name_en": "Sookmyung Women's University",
+      "domains" : ["sookmyung.ac.kr"],
+      "majors": [
+        {
+          "key": "sookmyung_koreanlanguageliterature",
+          "name_ko": "한국어문학부",
+          "name_en": "Korean Language & Literature"
+        },
+        {
+          "key": "sookmyung_historyculture",
+          "name_ko": "역사문화학과",
+          "name_en": "History & Culture"
+        },
+        {
+          "key": "sookmyung_frenchlanguageculture",
+          "name_ko": "프랑스언어·문화학과",
+          "name_en": "French Language & Culture"
+        },
+        {
+          "key": "sookmyung_chineselanguageliterature",
+          "name_ko": "중어중문학부",
+          "name_en": "Chinese Language & Literature"
+        },
+        {
+          "key": "sookmyung_germanlanguageculturestudies",
+          "name_ko": "독일언어·문화학과",
+          "name_en": "German Language & Culture Studies"
+        },
+        {
+          "key": "sookmyung_japanesestudies",
+          "name_ko": "일본학과",
+          "name_en": "Japanese Studies"
+        },
+        {
+          "key": "sookmyung_libraryinformationscience",
+          "name_ko": "문헌정보학과",
+          "name_en": "Library & Information Science"
+        },
+        {
+          "key": "sookmyung_culturetourism",
+          "name_ko": "문화관광학전공(문화관광외식학부)",
+          "name_en": "Culture & Tourism"
+        },
+        {
+          "key": "sookmyung_lecordonbleuhospitalitymanagement",
+          "name_ko": "르꼬르동블루외식경영전공(문화관광외식학부)",
+          "name_en": "Le Cordon Bleu Hospitality Management"
+        },
+        {
+          "key": "sookmyung_educationundergraduate",
+          "name_ko": "교육학부",
+          "name_en": "Education (Undergraduate)"
+        },
+        {
+          "key": "sookmyung_chemistry",
+          "name_ko": "화학과",
+          "name_en": "Chemistry"
+        },
+        {
+          "key": "sookmyung_biologicalsciences",
+          "name_ko": "생명시스템학부",
+          "name_en": "Biological Sciences"
+        },
+        {
+          "key": "sookmyung_mathematics",
+          "name_ko": "수학과",
+          "name_en": "Mathematics"
+        },
+        {
+          "key": "sookmyung_statistics",
+          "name_ko": "통계학과",
+          "name_en": "Statistics"
+        },
+        {
+          "key": "sookmyung_physicaleducationkinesiology",
+          "name_ko": "체육교육과",
+          "name_en": "Physical Education (Kinesiology)"
+        },
+        {
+          "key": "sookmyung_dance",
+          "name_ko": "무용과",
+          "name_en": "Dance"
+        },
+        {
+          "key": "sookmyung_chemicalbiologicalengineering",
+          "name_ko": "화공생명공학부",
+          "name_en": "Chemical & Biological Engineering"
+        },
+        {
+          "key": "sookmyung_artificialintelligenceengineering",
+          "name_ko": "인공지능공학부",
+          "name_en": "Artificial Intelligence Engineering"
+        },
+        {
+          "key": "sookmyung_electricalengineering",
+          "name_ko": "전기공학전공(첨단소재·전자융합공학부)",
+          "name_en": "Electrical Engineering"
+        },
+        {
+          "key": "sookmyung_materialsphysics",
+          "name_ko": "신소재물리전공(첨단소재·전자융합공학부)",
+          "name_en": "Materials Physics"
+        },
+        {
+          "key": "sookmyung_electronicsengineering",
+          "name_ko": "전자공학과",
+          "name_en": "Electronics Engineering"
+        },
+        {
+          "key": "sookmyung_computerscienceundergrad",
+          "name_ko": "컴퓨터과학전공(컴퓨터과학부)",
+          "name_en": "Computer Science (Undergrad)"
+        },
+        {
+          "key": "sookmyung_datascience",
+          "name_ko": "데이터사이언스전공(컴퓨터과학부)",
+          "name_en": "Data Science"
+        },
+        {
+          "key": "sookmyung_computersciencegraduate",
+          "name_ko": "컴퓨터공학과",
+          "name_en": "Computer Science (Graduate)"
+        },
+        {
+          "key": "sookmyung_mechanicalsystemsengineering",
+          "name_ko": "기계시스템학부",
+          "name_en": "Mechanical Systems Engineering"
+        },
+        {
+          "key": "sookmyung_advancedengineering",
+          "name_ko": "첨단공학부",
+          "name_en": "Advanced Engineering"
+        },
+        {
+          "key": "sookmyung_familyresourcemanagement",
+          "name_ko": "가족자원경영학과",
+          "name_en": "Family & Resource Management"
+        },
+        {
+          "key": "sookmyung_childwelfarestudies",
+          "name_ko": "아동복지학부",
+          "name_en": "Child Welfare & Studies"
+        },
+        {
+          "key": "sookmyung_clothingtextiles",
+          "name_ko": "의류학과",
+          "name_en": "Clothing & Textiles"
+        },
+        {
+          "key": "sookmyung_foodnutrition",
+          "name_ko": "식품영양학과",
+          "name_en": "Food & Nutrition"
+        },
+        {
+          "key": "sookmyung_politicalscienceinternationalrelations",
+          "name_ko": "정치외교학과",
+          "name_en": "Political Science & International Relations"
+        },
+        {
+          "key": "sookmyung_publicadministration",
+          "name_ko": "행정학과",
+          "name_en": "Public Administration"
+        },
+        {
+          "key": "sookmyung_socialpsychology",
+          "name_ko": "사회심리학과",
+          "name_en": "Social Psychology"
+        },
+        {
+          "key": "sookmyung_consumereconomics",
+          "name_ko": "소비자경제학과",
+          "name_en": "Consumer Economics"
+        },
+        {
+          "key": "sookmyung_law",
+          "name_ko": "법학부",
+          "name_en": "Law"
+        },
+        {
+          "key": "sookmyung_economics",
+          "name_ko": "경제학부",
+          "name_en": "Economics"
+        },
+        {
+          "key": "sookmyung_businessadministration",
+          "name_ko": "경영학부",
+          "name_en": "Business Administration"
+        },
+        {
+          "key": "sookmyung_vocalmusic",
+          "name_ko": "성악과",
+          "name_en": "Vocal Music"
+        },
+        {
+          "key": "sookmyung_piano",
+          "name_ko": "피아노과",
+          "name_en": "Piano"
+        },
+        {
+          "key": "sookmyung_orchestralinstruments",
+          "name_ko": "관현악과",
+          "name_en": "Orchestral Instruments"
+        },
+        {
+          "key": "sookmyung_composition",
+          "name_ko": "작곡과",
+          "name_en": "Composition"
+        },
+        {
+          "key": "sookmyung_pharmacy",
+          "name_ko": "약학과",
+          "name_en": "Pharmacy"
+        },
+        {
+          "key": "sookmyung_manufacturingpharmacy",
+          "name_ko": "제약학과",
+          "name_en": "Manufacturing Pharmacy"
+        },
+        {
+          "key": "sookmyung_fineartsvisualart",
+          "name_ko": "회화과",
+          "name_en": "Fine Arts (Visual Art)"
+        },
+        {
+          "key": "sookmyung_visualmediadesign",
+          "name_ko": "시각·영상디자인과",
+          "name_en": "Visual & Media Design"
+        },
+        {
+          "key": "sookmyung_industrialdesign",
+          "name_ko": "산업디자인과",
+          "name_en": "Industrial Design"
+        },
+        {
+          "key": "sookmyung_environmentaldesign",
+          "name_ko": "환경디자인과",
+          "name_en": "Environmental Design"
+        },
+        {
+          "key": "sookmyung_divisionofliberalstudiesopenmajor",
+          "name_ko": "자유전공학부",
+          "name_en": "Division of Liberal Studies (Open Major)"
+        },
+        {
+          "key": "sookmyung_globalcooperation",
+          "name_ko": "글로벌협력전공(글로벌서비스학부)",
+          "name_en": "Global Cooperation"
+        },
+        {
+          "key": "sookmyung_entrepreneurship",
+          "name_ko": "앙트러프러너십전공(글로벌서비스학부)",
+          "name_en": "Entrepreneurship"
+        },
+        {
+          "key": "sookmyung_englishlanguageliterature",
+          "name_ko": "영어영문학전공(영어영문학부)",
+          "name_en": "English Language & Literature"
+        },
+        {
+          "key": "sookmyung_teslteachingenglishasasecondlanguage",
+          "name_ko": "TESL전공(영어영문학부)",
+          "name_en": "TESL (Teaching English as a Second Language)"
+        },
+        {
+          "key": "sookmyung_schoolofcommunicationmedia",
+          "name_ko": "커뮤니케이션&미디어학부",
+          "name_en": "School of Communication & Media"
+        },
+        {
+          "key": "sookmyung_historyofart",
+          "name_ko": "미술사학과",
+          "name_en": "History of Art"
+        },
+        {
+          "key": "sookmyung_appliedphysics",
+          "name_ko": "응용물리학과",
+          "name_en": "Applied Physics"
+        },
+        {
+          "key": "sookmyung_softwareconvergence",
+          "name_ko": "소프트웨어융합학과",
+          "name_en": "Software Convergence"
+        },
+        {
+          "key": "sookmyung_climateenvironmentconvergence",
+          "name_ko": "기후환경융합학과",
+          "name_en": "Climate Environment Convergence"
+        },
+        {
+          "key": "sookmyung_tesolteachingenglishtospeakersofotherlanguages",
+          "name_ko": "TESOL학과",
+          "name_en": "TESOL (Teaching English to Speakers of Other Languages)"
+        },
+        {
+          "key": "sookmyung_traditionaldance",
+          "name_ko": "전통무용전공(전통예술학과)",
+          "name_en": "Traditional Dance"
+        },
+        {
+          "key": "sookmyung_traditionalfoodculture",
+          "name_ko": "전통식생활문화전공(전통예술학과)",
+          "name_en": "Traditional Food Culture"
+        },
+        {
+          "key": "sookmyung_traditionalmusic",
+          "name_ko": "전통음악전공(전통예술학과)",
+          "name_en": "Traditional Music"
+        },
+        {
+          "key": "sookmyung_floraldesign",
+          "name_ko": "화예디자인전공(라이프스타일디자인학과)",
+          "name_en": "Floral Design"
+        },
+        {
+          "key": "sookmyung_beautydesign",
+          "name_ko": "뷰티디자인전공(라이프스타일디자인학과)",
+          "name_en": "Beauty Design"
+        },
+        {
+          "key": "sookmyung_pianopedagogy",
+          "name_ko": "피아노교수학전공(예술교육학과)",
+          "name_en": "Piano Pedagogy"
+        },
+        {
+          "key": "sookmyung_childartseducation",
+          "name_ko": "아동예술교육전공(예술교육학과)",
+          "name_en": "Child Arts Education"
+        },
+        {
+          "key": "sookmyung_playtherapy",
+          "name_ko": "놀이치료학과",
+          "name_en": "Play Therapy"
+        },
+        {
+          "key": "sookmyung_arttherapy",
+          "name_ko": "미술치료학과",
+          "name_en": "Art Therapy"
+        },
+        {
+          "key": "sookmyung_talentdevelopment",
+          "name_ko": "인재개발전공(인적자원개발학과)",
+          "name_en": "Talent Development"
+        },
+        {
+          "key": "sookmyung_organizationalconsulting",
+          "name_ko": "조직컨설팅전공(인적자원개발학과)",
+          "name_en": "Organizational Consulting"
+        },
+        {
+          "key": "sookmyung_leadershipeducation",
+          "name_ko": "리더십교육전공(커리어개발학과)",
+          "name_en": "Leadership Education"
+        },
+        {
+          "key": "sookmyung_careercounseling",
+          "name_ko": "커리어상담전공(커리어개발학과)",
+          "name_en": "Career Counseling"
+        },
+        {
+          "key": "sookmyung_clinicalmusictherapy",
+          "name_ko": "임상음악치료학과",
+          "name_en": "Clinical Music Therapy"
+        },
+        {
+          "key": "sookmyung_culturalpolicy",
+          "name_ko": "문화정책전공(문화행정학과)",
+          "name_en": "Cultural Policy"
+        },
+        {
+          "key": "sookmyung_artsmanagement",
+          "name_ko": "예술경영전공(문화행정학과)",
+          "name_en": "Arts Management"
+        },
+        {
+          "key": "sookmyung_frenchculturalmanagement",
+          "name_ko": "프랑스문화매니지먼트전공(문화행정학과)",
+          "name_en": "French Cultural Management"
+        },
+        {
+          "key": "sookmyung_socialwelfare",
+          "name_ko": "사회복지전공(사회복지학과)",
+          "name_en": "Social Welfare"
+        },
+        {
+          "key": "sookmyung_multiculturalpolicy",
+          "name_ko": "다문화정책전공(사회복지학과)",
+          "name_en": "Multicultural Policy"
+        },
+        {
+          "key": "sookmyung_cosmeticsbeauty",
+          "name_ko": "향장미용학과",
+          "name_en": "Cosmetics & Beauty"
+        },
+        {
+          "key": "sookmyung_educationaltechnology",
+          "name_ko": "교육공학과",
+          "name_en": "Educational Technology"
+        },
+        {
+          "key": "sookmyung_earlychildhoodeducation",
+          "name_ko": "영유아교육학과",
+          "name_en": "Early Childhood Education"
+        },
+        {
+          "key": "sookmyung_silverbusiness",
+          "name_ko": "실버비즈니스학과",
+          "name_en": "Silver Business"
+        },
+        {
+          "key": "sookmyung_musictherapy",
+          "name_ko": "음악치료학과",
+          "name_en": "Music Therapy"
+        },
+        {
+          "key": "sookmyung_hrlabormba",
+          "name_ko": "인사·노동MBA",
+          "name_en": "HR & Labor MBA"
+        },
+        {
+          "key": "sookmyung_koreanlanguageeducation",
+          "name_ko": "국어교육전공",
+          "name_en": "Korean Language Education"
+        },
+        {
+          "key": "sookmyung_englishlanguageeducation",
+          "name_ko": "영어교육전공",
+          "name_en": "English Language Education"
+        },
+        {
+          "key": "sookmyung_mathematicseducation",
+          "name_ko": "수학교육전공",
+          "name_en": "Mathematics Education"
+        },
+        {
+          "key": "sookmyung_computerscienceeducation",
+          "name_ko": "컴퓨터교육전공",
+          "name_en": "Computer Science Education"
+        },
+        {
+          "key": "sookmyung_physicaleducationeducation",
+          "name_ko": "체육교육전공",
+          "name_en": "Physical Education Education"
+        },
+        {
+          "key": "sookmyung_musiceducation",
+          "name_ko": "음악교육전공",
+          "name_en": "Music Education"
+        },
+        {
+          "key": "sookmyung_counselingeducation",
+          "name_ko": "상담교육전공",
+          "name_en": "Counseling Education"
+        },
+        {
+          "key": "sookmyung_arteducation",
+          "name_ko": "미술교육전공",
+          "name_en": "Art Education"
+        }
+      ]
+    },
+    {
+      "key": "khu",
+      "name_ko": "경희대학교",
+      "name_en": "Kyung Hee University",
+      "domains" : ["khu.ac.kr"],
+      "majors": [
+        {
+          "key": "khu_globalbusiness",
+          "name_ko": "Global Business전공",
+          "name_en": "Global Business"
+        },
+        {
+          "key": "khu_globalleader",
+          "name_ko": "Global Leader전공",
+          "name_en": "Global Leader"
+        },
+        {
+          "key": "khu_internationaldevelopmentcooperation",
+          "name_ko": "국제개발협력학과",
+          "name_en": "International Development Cooperation"
+        },
+        {
+          "key": "khu_internationalrelations",
+          "name_ko": "국제관계학과",
+          "name_en": "International Relations"
+        },
+        {
+          "key": "khu_internationalbusinessandtrade",
+          "name_ko": "국제통상·금융투자학부",
+          "name_en": "International Business and Trade"
+        },
+        {
+          "key": "khu_internationalstudies",
+          "name_ko": "국제학과",
+          "name_en": "International Studies"
+        },
+        {
+          "key": "khu_gerontologicalnursing",
+          "name_ko": "노인전문간호사전공",
+          "name_en": "Gerontological Nursing"
+        },
+        {
+          "key": "khu_eastwestmedicalscience",
+          "name_ko": "동서의과학과",
+          "name_en": "East-West Medical Science"
+        },
+        {
+          "key": "khu_digitalmediaplatform",
+          "name_ko": "디지털미디어플랫폼학과",
+          "name_en": "Digital Media Platform"
+        },
+        {
+          "key": "khu_russian",
+          "name_ko": "러시아어학과",
+          "name_en": "Russian"
+        },
+        {
+          "key": "khu_ballet",
+          "name_ko": "발레전공",
+          "name_en": "Ballet"
+        },
+        {
+          "key": "khu_law",
+          "name_ko": "법학과",
+          "name_en": "Law"
+        },
+        {
+          "key": "khu_healtheducation",
+          "name_ko": "보건교육전공",
+          "name_en": "Health Education"
+        },
+        {
+          "key": "khu_realestate",
+          "name_ko": "부동산학과",
+          "name_en": "Real Estate"
+        },
+        {
+          "key": "khu_bigdataanalytics",
+          "name_ko": "빅데이터응용학과",
+          "name_en": "Big Data Analytics"
+        },
+        {
+          "key": "khu_history",
+          "name_ko": "사학과",
+          "name_en": "History"
+        },
+        {
+          "key": "khu_socialwelfare",
+          "name_ko": "사회복지학과",
+          "name_en": "Social Welfare"
+        },
+        {
+          "key": "khu_sociology",
+          "name_ko": "사회학과",
+          "name_en": "Sociology"
+        },
+        {
+          "key": "khu_industrialdesign",
+          "name_ko": "산업디자인학과",
+          "name_en": "Industrial Design"
+        },
+        {
+          "key": "khu_counselingpsychology",
+          "name_ko": "상담심리전공",
+          "name_en": "Counseling Psychology"
+        },
+        {
+          "key": "khu_businesseducation",
+          "name_ko": "상업교육전공",
+          "name_en": "Business Education"
+        },
+        {
+          "key": "khu_biologyeducation",
+          "name_ko": "생물교육전공",
+          "name_en": "Biology Education"
+        },
+        {
+          "key": "khu_biology",
+          "name_ko": "생물학과",
+          "name_en": "Biology"
+        },
+        {
+          "key": "khu_biomedicalscience",
+          "name_ko": "생체의과학과",
+          "name_en": "Biomedical Science"
+        },
+        {
+          "key": "khu_softwareconvergence",
+          "name_ko": "소프트웨어융합학과",
+          "name_en": "Software Convergence"
+        },
+        {
+          "key": "khu_mathematics",
+          "name_ko": "수학과",
+          "name_en": "Mathematics"
+        },
+        {
+          "key": "khu_mathematicseducation",
+          "name_ko": "수학교육전공",
+          "name_en": "Mathematics Education"
+        },
+        {
+          "key": "khu_smartfarmscience",
+          "name_ko": "스마트팜과학과",
+          "name_en": "Smart Farm Science"
+        },
+        {
+          "key": "khu_spanish",
+          "name_ko": "스페인어학과",
+          "name_en": "Spanish"
+        },
+        {
+          "key": "khu_sportsdatanetworkaiplus",
+          "name_ko": "스포츠데이터·네트워크·AI플러스학과",
+          "name_en": "Sports Data・Network・AI Plus"
+        },
+        {
+          "key": "khu_sportsmedicinescience",
+          "name_ko": "스포츠의·과학전공",
+          "name_en": "Sports Medicine Science"
+        },
+        {
+          "key": "khu_sportsmedicine",
+          "name_ko": "스포츠의학과",
+          "name_en": "Sports Medicine"
+        },
+        {
+          "key": "khu_coaching",
+          "name_ko": "스포츠지도학과",
+          "name_en": "Coaching"
+        },
+        {
+          "key": "khu_visualinformationdesign",
+          "name_ko": "시각디자인학과",
+          "name_en": "Visual Information Design"
+        },
+        {
+          "key": "khu_civilsocietyngo",
+          "name_ko": "시민사회·NGO학과",
+          "name_en": "Civil Society & NGO"
+        },
+        {
+          "key": "khu_neuroscience",
+          "name_ko": "신경과학과",
+          "name_en": "Neuroscience"
+        },
+        {
+          "key": "khu_plantenvironmentalnewresources",
+          "name_ko": "식물·환경신소재공학과",
+          "name_en": "Plant & Environmental New Resources"
+        },
+        {
+          "key": "khu_foodscienceandbiotechnology",
+          "name_ko": "식품생명공학과",
+          "name_en": "Food Science and Biotechnology"
+        },
+        {
+          "key": "khu_foodandnutrition",
+          "name_ko": "식품영양학과",
+          "name_en": "Food and Nutrition"
+        },
+        {
+          "key": "khu_childandfamilystudies",
+          "name_ko": "아동가족학과",
+          "name_en": "Child and Family Studies"
+        },
+        {
+          "key": "khu_englisheducation",
+          "name_ko": "영어교육전공",
+          "name_en": "English Education"
+        },
+        {
+          "key": "khu_englishlanguageliterature",
+          "name_ko": "영어영문학과",
+          "name_en": "English Language & Literature"
+        },
+        {
+          "key": "khu_englishculture",
+          "name_ko": "영미문화전공",
+          "name_en": "English Culture"
+        },
+        {
+          "key": "khu_englishlanguageliteratureglobal",
+          "name_ko": "영미어문전공",
+          "name_en": "English Language & Literature (Global)"
+        },
+        {
+          "key": "khu_nutritioneducation",
+          "name_ko": "영양교육전공",
+          "name_en": "Nutrition Education"
+        },
+        {
+          "key": "khu_appliedphysics",
+          "name_ko": "응용물리학과",
+          "name_en": "Applied Physics"
+        },
+        {
+          "key": "khu_appliedmathematics",
+          "name_ko": "응용수학과",
+          "name_en": "Applied Mathematics"
+        },
+        {
+          "key": "khu_appliedenglishlinguisticstranslation",
+          "name_ko": "응용영어통번역학과",
+          "name_en": "Applied English Linguistics & Translation"
+        },
+        {
+          "key": "khu_appliedchemistry",
+          "name_ko": "응용화학과",
+          "name_en": "Applied Chemistry"
+        },
+        {
+          "key": "khu_premedicine",
+          "name_ko": "의예과",
+          "name_en": "Premedicine"
+        },
+        {
+          "key": "khu_medicine",
+          "name_ko": "의학과",
+          "name_en": "Medicine"
+        },
+        {
+          "key": "khu_parliamentaryelectionpartystudies",
+          "name_ko": "의회·선거·정당학과",
+          "name_en": "Parliamentary, Election & Party Studies"
+        },
+        {
+          "key": "khu_clinicalnursing",
+          "name_ko": "임상간호전문가전공",
+          "name_en": "Clinical Nursing"
+        },
+        {
+          "key": "khu_clinicalkoreanmedicine",
+          "name_ko": "임상한의학과",
+          "name_en": "Clinical Korean Medicine"
+        },
+        {
+          "key": "khu_composition",
+          "name_ko": "작곡과",
+          "name_en": "Composition"
+        },
+        {
+          "key": "khu_strategiccommunication",
+          "name_ko": "전략커뮤니케이션학과",
+          "name_en": "Strategic Communication"
+        },
+        {
+          "key": "khu_electronicengineering",
+          "name_ko": "전자공학과",
+          "name_en": "Electronic Engineering"
+        },
+        {
+          "key": "khu_electronicinformationconvergenceengineering",
+          "name_ko": "전자정보융합공학과",
+          "name_en": "Electronic & Information Convergence Engineering"
+        },
+        {
+          "key": "khu_precisionmedicine",
+          "name_ko": "정밀의료학과",
+          "name_en": "Precision Medicine"
+        },
+        {
+          "key": "khu_policystudies",
+          "name_ko": "정책학과",
+          "name_en": "Policy Studies"
+        },
+        {
+          "key": "khu_politicalscienceintlrelations",
+          "name_ko": "정치외교학과",
+          "name_en": "Political Science & Int’l Relations"
+        },
+        {
+          "key": "khu_politicalscience",
+          "name_ko": "정치학과",
+          "name_en": "Political Science"
+        },
+        {
+          "key": "khu_culinaryartfooddesign",
+          "name_ko": "조리&푸드디자인학과",
+          "name_en": "Culinary Art & Food Design"
+        },
+        {
+          "key": "khu_culinaryindustrymanagement",
+          "name_ko": "조리산업학과",
+          "name_en": "Culinary Industry Management"
+        },
+        {
+          "key": "khu_culinaryfoodservicemanagement",
+          "name_ko": "조리외식경영학과",
+          "name_en": "Culinary & Foodservice Management"
+        },
+        {
+          "key": "khu_sculpture",
+          "name_ko": "조소전공",
+          "name_en": "Sculpture"
+        },
+        {
+          "key": "khu_chinese",
+          "name_ko": "중국어학과",
+          "name_en": "Chinese"
+        },
+        {
+          "key": "khu_geography",
+          "name_ko": "지리학과",
+          "name_en": "Geography"
+        },
+        {
+          "key": "khu_predentistry",
+          "name_ko": "치의예과",
+          "name_en": "Predentistry"
+        },
+        {
+          "key": "khu_dentistry",
+          "name_ko": "치의학과",
+          "name_en": "Dentistry"
+        },
+        {
+          "key": "khu_conventionexhibitionmanagement",
+          "name_ko": "컨벤션전시경영학과",
+          "name_en": "Convention & Exhibition Management"
+        },
+        {
+          "key": "khu_computerengineering",
+          "name_ko": "컴퓨터공학과",
+          "name_en": "Computer Engineering"
+        },
+        {
+          "key": "khu_taekwondostudies",
+          "name_ko": "태권도학전공",
+          "name_en": "Taekwondo Studies"
+        },
+        {
+          "key": "khu_medicalhumanities",
+          "name_ko": "통합의료인문학과",
+          "name_en": "Medical Humanities"
+        },
+        {
+          "key": "khu_french",
+          "name_ko": "프랑스어학과",
+          "name_en": "French"
+        },
+        {
+          "key": "khu_koreandance",
+          "name_ko": "한국무용전공",
+          "name_en": "Korean Dance"
+        },
+        {
+          "key": "khu_teachingkoreanasaforeignlanguage",
+          "name_ko": "한국어교육전공",
+          "name_en": "Teaching Korean as a Foreign Language"
+        },
+        {
+          "key": "khu_koreanlanguage",
+          "name_ko": "한국어학과",
+          "name_en": "Korean (Language)"
+        },
+        {
+          "key": "khu_koreanpainting",
+          "name_ko": "한국화전공",
+          "name_en": "Korean Painting"
+        },
+        {
+          "key": "khu_orientalmedicinalmaterialsprocessing",
+          "name_ko": "한방생명공학과",
+          "name_en": "Oriental Medicinal Materials & Processing"
+        },
+        {
+          "key": "khu_orientalpharmaceuticalscience",
+          "name_ko": "한약학과",
+          "name_en": "Oriental Pharmaceutical Science"
+        },
+        {
+          "key": "khu_prekoreanmedicine",
+          "name_ko": "한의예과",
+          "name_en": "Pre-Korean Medicine"
+        },
+        {
+          "key": "khu_koreanmedicine",
+          "name_ko": "한의학과",
+          "name_en": "Korean Medicine"
+        },
+        {
+          "key": "khu_publicadministration",
+          "name_ko": "행정학과",
+          "name_en": "Public Administration"
+        },
+        {
+          "key": "khu_hospitalitymanagement",
+          "name_ko": "호스피탈리티경영학과",
+          "name_en": "Hospitality Management"
+        },
+        {
+          "key": "khu_hotelmanagement",
+          "name_ko": "호텔경영학과",
+          "name_en": "Hotel Management"
+        },
+        {
+          "key": "khu_chemistry",
+          "name_ko": "화학과",
+          "name_en": "Chemistry"
+        },
+        {
+          "key": "khu_chemistryeducation",
+          "name_ko": "화학교육전공",
+          "name_en": "Chemistry Education"
+        },
+        {
+          "key": "khu_landscapearchitecture",
+          "name_ko": "환경조경디자인학과",
+          "name_en": "Landscape Architecture"
+        },
+        {
+          "key": "khu_accountingtaxation",
+          "name_ko": "회계·세무학과",
+          "name_en": "Accounting & Taxation"
+        },
+        {
+          "key": "khu_drawingpainting",
+          "name_ko": "회화전공",
+          "name_en": "Drawing & Painting"
+        }
+      ]
+    }
+  ]
+}
